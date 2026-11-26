@@ -1,0 +1,962 @@
+[
+  {
+    "id": 1,
+    "category": "Music",
+    "title": "Aleksandra Janeva",
+    "description": "Concert style - all songs macedonian.",
+    "location": "Heraklea",
+    "time": "10.10.2026 | 20:00h"
+  },
+  {
+    "id": 2,
+    "category": "Music",
+    "title": "Vlatko Stefanovski Trio",
+    "description": "Acoustic ethno-jazz guitar performance under the stars.",
+    "location": "Heraklea",
+    "time": "12.10.2026 | 21:00h"
+  },
+  {
+    "id": 3,
+    "category": "Music",
+    "title": "Karolina Gocheva Live",
+    "description": "Pop & pop-folk hit collection concert.",
+    "location": "Officers' House Bitola",
+    "time": "15.10.2026 | 20:30h"
+  },
+  {
+    "id": 4,
+    "category": "Music",
+    "title": "Folklore Night: Tanec Ensemble",
+    "description": "Traditional Macedonian folk dance and music assembly.",
+    "location": "Center for Culture Bitola",
+    "time": "18.10.2026 | 19:00h"
+  },
+  {
+    "id": 5,
+    "category": "Music",
+    "title": "Lozano Live Tour",
+    "description": "Acoustic acoustic pop session featuring top radio chart-toppers.",
+    "location": "Magnolia Square",
+    "time": "20.10.2026 | 21:00h"
+  },
+  {
+    "id": 6,
+    "category": "Music",
+    "title": "Slatkaristika Hip-Hop Night",
+    "description": "Hip-hop and urban beat live concert.",
+    "location": "Gradski Park Bitola",
+    "time": "22.10.2026 | 22:00h"
+  },
+  {
+    "id": 7,
+    "category": "Music",
+    "title": "2bona Open Air Party",
+    "description": "Trap and modern hip-hop music festival night.",
+    "location": "Pelister Ski Center Stage",
+    "time": "25.10.2026 | 21:30h"
+  },
+  {
+    "id": 8,
+    "category": "Music",
+    "title": "Simon Trpčeski Piano Recital",
+    "description": "Classical piano masterpieces from Chopin and Rachmaninoff.",
+    "location": "Officers' House Hall",
+    "time": "28.10.2026 | 19:30h"
+  },
+  {
+    "id": 9,
+    "category": "Music",
+    "title": "Elena Risteska Unplugged",
+    "description": "Intimate vocal acoustic performance.",
+    "location": "Center for Culture Bitola",
+    "time": "01.11.2026 | 20:00h"
+  },
+  {
+    "id": 10,
+    "category": "Music",
+    "title": "Džambo Aguševi Orchestra",
+    "description": "High-energy Balkan brass band explosive concert.",
+    "location": "Shirok Sokak Pedestrian Stage",
+    "time": "03.11.2026 | 21:00h"
+  },
+  {
+    "id": 11,
+    "category": "Music",
+    "title": "Tamara Todevska Special",
+    "description": "Soulful ballad night and Eurovision highlights.",
+    "location": "Heraklea Amphitheater",
+    "time": "05.11.2026 | 20:00h"
+  },
+  {
+    "id": 12,
+    "category": "Music",
+    "title": "Galoski Electronic Set",
+    "description": "House and EDM night with regional DJ guest lineup.",
+    "location": "Summer Club Gold",
+    "time": "07.11.2026 | 23:00h"
+  },
+  {
+    "id": 13,
+    "category": "Music",
+    "title": "Kičani Orkestar Gypsy Brass",
+    "description": "Authentic Roma fanfare brass music and dance night.",
+    "location": "Old Bazaar Square",
+    "time": "10.11.2026 | 20:30h"
+  },
+  {
+    "id": 14,
+    "category": "Music",
+    "title": "Leb i Sol Revival Tour",
+    "description": "Classic Balkan fusion rock band playing classic hits.",
+    "location": "Heraklea",
+    "time": "12.11.2026 | 21:00h"
+  },
+  {
+    "id": 15,
+    "category": "Music",
+    "title": "Pajak Modern Pop Showcase",
+    "description": "Modern urban pop and R&B summer jam.",
+    "location": "Magnolia Square",
+    "time": "15.11.2026 | 20:00h"
+  },
+  {
+    "id": 16,
+    "category": "Music",
+    "title": "Indie Rock Night: Funk Shui",
+    "description": "Alternative and indie rock sounds from Bitola locals.",
+    "location": "Club Jagoda",
+    "time": "18.11.2026 | 21:30h"
+  },
+  {
+    "id": 17,
+    "category": "Music",
+    "title": "Toše Proeski Tribute Evening",
+    "description": "Commemorative orchestra concert honoring the pop icon.",
+    "location": "Center for Culture Bitola",
+    "time": "20.11.2026 | 19:30h"
+  },
+  {
+    "id": 18,
+    "category": "Music",
+    "title": "Superhiks Ska Punk Fiesta",
+    "description": "High-octane brass ska-punk concert event.",
+    "location": "Youth Cultural Center Bitola",
+    "time": "22.11.2026 | 22:00h"
+  },
+  {
+    "id": 19,
+    "category": "Music",
+    "title": "Chamber Orchestra Bitola",
+    "description": "Classic Mozart and Beethoven evening.",
+    "location": "Officers' House Bitola",
+    "time": "25.11.2026 | 19:00h"
+  },
+  {
+    "id": 20,
+    "category": "Music",
+    "title": "Synthwave Night with Marga Sol",
+    "description": "Chillout, deep house, and ambient soundscapes.",
+    "location": "Lounge Bar Porta",
+    "time": "28.11.2026 | 22:00h"
+  },
+  {
+    "id": 21,
+    "category": "Sports",
+    "title": "Pelister vs Vardar Derby",
+    "description": "First Football League rivalry showdown match.",
+    "location": "Tumbe Kafe Stadium",
+    "time": "11.10.2026 | 16:00h"
+  },
+  {
+    "id": 22,
+    "category": "Sports",
+    "title": "Bitola City Run 10k",
+    "description": "Annual autumn marathon & 10 km street race.",
+    "location": "Shirok Sokak Start Line",
+    "time": "13.10.2026 | 09:00h"
+  },
+  {
+    "id": 23,
+    "category": "Sports",
+    "title": "Pelister Handball Superleague Cup",
+    "description": "RK Eurofarm Pelister vs RK Vardar champions clash.",
+    "location": "Boro Čurlevski Sports Hall",
+    "time": "16.10.2026 | 18:30h"
+  },
+  {
+    "id": 24,
+    "category": "Sports",
+    "title": "Baba Mountain Trail Marathon",
+    "description": "Extensive 30km trail run through Pelister National Park.",
+    "location": "Pelister National Park",
+    "time": "19.10.2026 | 08:00h"
+  },
+  {
+    "id": 25,
+    "category": "Sports",
+    "title": "3x3 Streetball Championship",
+    "description": "FIBA regional 3-on-3 basketball tournament.",
+    "location": "Magnolia Square Outdoor Court",
+    "time": "21.10.2026 | 17:00h"
+  },
+  {
+    "id": 26,
+    "category": "Sports",
+    "title": "Macedonia Open Table Tennis",
+    "description": "Regional singles and doubles tournament.",
+    "location": "Boro Čurlevski Sports Hall",
+    "time": "24.10.2026 | 10:00h"
+  },
+  {
+    "id": 27,
+    "category": "Sports",
+    "title": "Pelister MTB Challenge",
+    "description": "Cross-country mountain bike race through pine forests.",
+    "location": "Magarevo Village Base",
+    "time": "27.10.2026 | 09:30h"
+  },
+  {
+    "id": 28,
+    "category": "Sports",
+    "title": "Bitola Open Tennis Cup",
+    "description": "Clay court championship match finals.",
+    "location": "TK Bitola Courts",
+    "time": "30.10.2026 | 14:00h"
+  },
+  {
+    "id": 29,
+    "category": "Sports",
+    "title": "Regional Karate Open",
+    "description": "Kumite and Kata championship tournament.",
+    "location": "Partizan Sports Hall",
+    "time": "02.11.2026 | 11:00h"
+  },
+  {
+    "id": 30,
+    "category": "Sports",
+    "title": "North Macedonia Volleyball League",
+    "description": "Pelister Volley vs Rabotnički Skopje.",
+    "location": "Boro Čurlevski Sports Hall",
+    "time": "04.11.2026 | 19:00h"
+  },
+  {
+    "id": 31,
+    "category": "Sports",
+    "title": "Night Alpine Ski Challenge",
+    "description": "Slalom skiing competition under floodlights.",
+    "location": "Pelister Ski Center",
+    "time": "08.11.2026 | 18:00h"
+  },
+  {
+    "id": 32,
+    "category": "Sports",
+    "title": "Bitola Chess Grand Prix",
+    "description": "Blitz and Classical chess open tournament.",
+    "location": "City Library Reading Hall",
+    "time": "11.11.2026 | 10:00h"
+  },
+  {
+    "id": 33,
+    "category": "Sports",
+    "title": "Youth Football Academy Cup",
+    "description": "U-18 regional football tournament finals.",
+    "location": "Pavel Shatev Field",
+    "time": "14.11.2026 | 12:00h"
+  },
+  {
+    "id": 34,
+    "category": "Sports",
+    "title": "Crossfit Pelister Games",
+    "description": "Fitness multi-discipline endurance contest.",
+    "location": "Gradski Park Arena",
+    "time": "16.11.2026 | 09:00h"
+  },
+  {
+    "id": 35,
+    "category": "Sports",
+    "title": "National Judo Championship",
+    "description": "Men and women weight class finals.",
+    "location": "Boro Čurlevski Sports Hall",
+    "time": "19.11.2026 | 10:30h"
+  },
+  {
+    "id": 36,
+    "category": "Sports",
+    "title": "Pelister Downhill Freeride",
+    "description": "Extreme downhill mountain biking down Mt. Baba.",
+    "location": "Golemo Ezero Trail Head",
+    "time": "21.11.2026 | 10:00h"
+  },
+  {
+    "id": 37,
+    "category": "Sports",
+    "title": "Bitola Bowling League Final",
+    "description": "Individual and team bowling championship night.",
+    "location": "Striker Alley Bitola",
+    "time": "24.11.2026 | 20:00h"
+  },
+  {
+    "id": 38,
+    "category": "Sports",
+    "title": "Pelister Rock Climbing Meet",
+    "description": "Bouldering and top-rope climbing festival.",
+    "location": "Molika Rock Walls",
+    "time": "26.11.2026 | 09:00h"
+  },
+  {
+    "id": 39,
+    "category": "Sports",
+    "title": "Pelister Basketball League Night",
+    "description": "KK Pelister vs KK MZT Skopje.",
+    "location": "Boro Čurlevski Sports Hall",
+    "time": "29.11.2026 | 18:00h"
+  },
+  {
+    "id": 40,
+    "category": "Sports",
+    "title": "Pelister Snowshoeing Expedition",
+    "description": "Guided winter alpine trail trekking event.",
+    "location": "Pelister National Park Center",
+    "time": "02.12.2026 | 08:30h"
+  },
+  {
+    "id": 41,
+    "category": "Art",
+    "title": "Manaki Brothers Film Retrospective",
+    "description": "Exhibition of early 20th-century cinematography artifacts.",
+    "location": "Manaki Cinema",
+    "time": "10.10.2026 | 18:00h"
+  },
+  {
+    "id": 42,
+    "category": "Art",
+    "title": "Heraclea Mosaic Art Expo",
+    "description": "Exhibition detailing ancient Roman and Byzantine mosaics.",
+    "location": "NI Institute & Museum Bitola",
+    "time": "14.10.2026 | 11:00h"
+  },
+  {
+    "id": 43,
+    "category": "Art",
+    "title": "Modern Fine Art Collection",
+    "description": "Contemporary Macedonian oil canvas paintings showcase.",
+    "location": "Yeni Mosque Art Gallery",
+    "time": "17.10.2026 | 19:00h"
+  },
+  {
+    "id": 44,
+    "category": "Art",
+    "title": "Bitola Photo Salon 2026",
+    "description": "International photography competition display.",
+    "location": "Officers' House Gallery",
+    "time": "20.10.2026 | 18:30h"
+  },
+  {
+    "id": 45,
+    "category": "Art",
+    "title": "Sculptures of Mt. Baba",
+    "description": "Outdoor bronze and marble modern sculpture display.",
+    "location": "Gradski Park Sculptures Path",
+    "time": "23.10.2026 | 16:00h"
+  },
+  {
+    "id": 46,
+    "category": "Art",
+    "title": "Traditional Woodcarving Expo",
+    "description": "Macedonian heritage iconostasis and wooden art crafting.",
+    "location": "Bezisten Covered Market",
+    "time": "26.10.2026 | 12:00h"
+  },
+  {
+    "id": 47,
+    "category": "Art",
+    "title": "Bitola Street Graffiti Fair",
+    "description": "Live street art painting and mural contest.",
+    "location": "Old Bazaar Alleyways",
+    "time": "29.10.2026 | 15:00h"
+  },
+  {
+    "id": 48,
+    "category": "Art",
+    "title": "Ottoman Calligraphy Showcase",
+    "description": "Historic manuscripts and classical manuscript designs.",
+    "location": "Ishak Chelebi Mosque Courtyard",
+    "time": "01.11.2026 | 14:00h"
+  },
+  {
+    "id": 49,
+    "category": "Art",
+    "title": "Bitola International Theater Fest",
+    "description": "Experimental modern dramatic theater stage works.",
+    "location": "Bitola National Theatre",
+    "time": "04.11.2026 | 20:00h"
+  },
+  {
+    "id": 50,
+    "category": "Art",
+    "title": "Ceramic and Pottery Expo",
+    "description": "Handmade clay vessels, tiles, and studio ceramics.",
+    "location": "Magaza Art Space",
+    "time": "06.11.2026 | 17:00h"
+  },
+  {
+    "id": 51,
+    "category": "Art",
+    "title": "Consular Architecture Walk",
+    "description": "Architectural sketch and photo exhibition of old consulates.",
+    "location": "Shirok Sokak Center",
+    "time": "09.11.2026 | 11:00h"
+  },
+  {
+    "id": 52,
+    "category": "Art",
+    "title": "Avant-Garde Installation",
+    "description": "Interactive light and sound immersive art room.",
+    "location": "Youth Cultural Center Bitola",
+    "time": "12.11.2026 | 19:30h"
+  },
+  {
+    "id": 53,
+    "category": "Art",
+    "title": "Watercolor Autumn Scenery",
+    "description": "Landscape watercolor paintings of Pelister National Park.",
+    "location": "Officers' House Bitola",
+    "time": "15.11.2026 | 18:00h"
+  },
+  {
+    "id": 54,
+    "category": "Art",
+    "title": "Contemporary Tapestry Exhibition",
+    "description": "Hand-woven wool tapestry gallery walk.",
+    "location": "Magaza Art Space",
+    "time": "17.11.2026 | 17:30h"
+  },
+  {
+    "id": 55,
+    "category": "Art",
+    "title": "Abstract Digital Art Fair",
+    "description": "Digital graphics, 3D renders, and NFT visual collections.",
+    "location": "Innovate Hub Hall",
+    "time": "20.11.2026 | 19:00h"
+  },
+  {
+    "id": 56,
+    "category": "Art",
+    "title": "Children's Art & Sketch Workshop",
+    "description": "Interactive outdoor watercolor painting masterclass.",
+    "location": "Gradski Park Pavilion",
+    "time": "23.11.2026 | 11:00h"
+  },
+  {
+    "id": 57,
+    "category": "Art",
+    "title": "Short Film Night: Balkan Voices",
+    "description": "Screening of indie short films by regional directors.",
+    "location": "Manaki Cinema",
+    "time": "25.11.2026 | 20:30h"
+  },
+  {
+    "id": 58,
+    "category": "Art",
+    "title": "Posters & Graphic Design Expo",
+    "description": "50 years of Macedonian concert poster designs.",
+    "location": "Center for Culture Bitola",
+    "time": "27.11.2026 | 18:00h"
+  },
+  {
+    "id": 59,
+    "category": "Art",
+    "title": "Monochrome Portrait Collection",
+    "description": "Black and white photographic portraiture series.",
+    "location": "NI Institute & Museum Bitola",
+    "time": "30.11.2026 | 17:00h"
+  },
+  {
+    "id": 60,
+    "category": "Art",
+    "title": "Winter Glass Blowing Exhibition",
+    "description": "Artistic blown glass sculptures and craftsmanship.",
+    "location": "Old Bazaar Artisan Studio",
+    "time": "03.12.2026 | 16:30h"
+  },
+  {
+    "id": 61,
+    "category": "Tech",
+    "title": "Bitola Tech Summit 2026",
+    "description": "Keynotes on AI, Cloud infrastructure, and Software Architecture.",
+    "location": "Hotel Epinal Conference Center",
+    "time": "12.10.2026 | 09:00h"
+  },
+  {
+    "id": 62,
+    "category": "Tech",
+    "title": "AI & Machine Learning Meetup",
+    "description": "Discussion on LLMs and computer vision implementations.",
+    "location": "Coworking Space Bitola",
+    "time": "15.10.2026 | 18:00h"
+  },
+  {
+    "id": 63,
+    "category": "Tech",
+    "title": "Balkan Hackathon 2026",
+    "description": "48-hour coding marathon for sustainable smart city solutions.",
+    "location": "Faculty of Information Technology",
+    "time": "17.10.2026 | 10:00h"
+  },
+  {
+    "id": 64,
+    "category": "Tech",
+    "title": "Web3 & Blockchain Forum",
+    "description": "DeFi applications and smart contract security panel.",
+    "location": "Innovate Hub Bitola",
+    "time": "20.10.2026 | 17:30h"
+  },
+  {
+    "id": 65,
+    "category": "Tech",
+    "title": "Cybersecurity Workshops",
+    "description": "Ethical hacking and network defense tutorials.",
+    "location": "Faculty of Technical Sciences",
+    "time": "23.10.2026 | 14:00h"
+  },
+  {
+    "id": 66,
+    "category": "Tech",
+    "title": "GameDev Bitola Expo",
+    "description": "Indie video game demos using Unreal Engine and Unity.",
+    "location": "Youth Cultural Center Bitola",
+    "time": "26.10.2026 | 11:00h"
+  },
+  {
+    "id": 67,
+    "category": "Tech",
+    "title": "DevOps & Cloud Native Meetup",
+    "description": "Kubernetes orchestration and CI/CD pipelines.",
+    "location": "Coworking Space Bitola",
+    "time": "29.10.2026 | 18:30h"
+  },
+  {
+    "id": 68,
+    "category": "Tech",
+    "title": "Startup Pitch Night",
+    "description": "Regional tech startups present to angel investors.",
+    "location": "Officers' House Conference Room",
+    "time": "01.11.2026 | 19:00h"
+  },
+  {
+    "id": 69,
+    "category": "Tech",
+    "title": "Frontend Developers Gathering",
+    "description": "React, Vue, and modern CSS architecture talks.",
+    "location": "Innovate Hub Bitola",
+    "time": "04.11.2026 | 18:00h"
+  },
+  {
+    "id": 70,
+    "category": "Tech",
+    "title": "IoT & Smart Home Conference",
+    "description": "Hardware microcontrollers and embedded systems showcase.",
+    "location": "Hotel Epinal Hall",
+    "time": "07.11.2026 | 10:00h"
+  },
+  {
+    "id": 71,
+    "category": "Tech",
+    "title": "Mobile App Dev Con",
+    "description": "Flutter and Swift iOS development trends.",
+    "location": "Faculty of Information Technology",
+    "time": "10.11.2026 | 13:00h"
+  },
+  {
+    "id": 72,
+    "category": "Tech",
+    "title": "Python & Data Science Workshop",
+    "description": "Pandas, NumPy, and predictive data analysis.",
+    "location": "Coworking Space Bitola",
+    "time": "13.11.2026 | 17:00h"
+  },
+  {
+    "id": 73,
+    "category": "Tech",
+    "title": "Robotics & Automation Fair",
+    "description": "Industrial robotics arms and autonomous drone demos.",
+    "location": "Faculty of Technical Sciences",
+    "time": "16.11.2026 | 11:00h"
+  },
+  {
+    "id": 74,
+    "category": "Tech",
+    "title": "Open Source Code Camp",
+    "description": "Collaborative pull request sprint and mentorship.",
+    "location": "Innovate Hub Bitola",
+    "time": "18.11.2026 | 10:00h"
+  },
+  {
+    "id": 75,
+    "category": "Tech",
+    "title": "UX/UI Design Masterclass",
+    "description": "User research, wireframing, and Figma prototyping.",
+    "location": "Youth Cultural Center Bitola",
+    "time": "21.11.2026 | 15:00h"
+  },
+  {
+    "id": 76,
+    "category": "Tech",
+    "title": "E-Commerce Tech Forum",
+    "description": "Scaling shop platforms and payment gateway integrations.",
+    "location": "Hotel Epinal Hall",
+    "time": "24.11.2026 | 14:00h"
+  },
+  {
+    "id": 77,
+    "category": "Tech",
+    "title": "AR/VR Spatial Computing Demo",
+    "description": "Hands-on experience with Apple Vision & Meta Quest apps.",
+    "location": "Innovate Hub Bitola",
+    "time": "27.11.2026 | 16:00h"
+  },
+  {
+    "id": 78,
+    "category": "Tech",
+    "title": "Product Management Talks",
+    "description": "Agile methodologies, sprint planning, and user stories.",
+    "location": "Coworking Space Bitola",
+    "time": "30.11.2026 | 18:00h"
+  },
+  {
+    "id": 79,
+    "category": "Tech",
+    "title": "Database Architecture Summit",
+    "description": "PostgreSQL, MongoDB, and high-load database tuning.",
+    "location": "Faculty of Technical Sciences",
+    "time": "02.12.2026 | 12:00h"
+  },
+  {
+    "id": 80,
+    "category": "Tech",
+    "title": "Women in Tech Macedonia",
+    "description": "Panel discussion, career mentorship, and networking.",
+    "location": "Officers' House Hall",
+    "time": "05.12.2026 | 17:00h"
+  },
+  {
+    "id": 81,
+    "category": "Bars",
+    "title": "Craft Beer Fest at Bar Čaršija",
+    "description": "Tasting local microbrews and artisanal IPAs.",
+    "location": "Bar Čaršija (Old Bazaar)",
+    "time": "10.10.2026 | 21:00h"
+  },
+  {
+    "id": 82,
+    "category": "Bars",
+    "title": "Jazz & Cocktails at Shirok Sokak",
+    "description": "Live sax acoustics and signature mixology cocktails.",
+    "location": "Lounge Bar Porta",
+    "time": "13.10.2026 | 21:30h"
+  },
+  {
+    "id": 83,
+    "category": "Bars",
+    "title": "Retro 80s Rock Party",
+    "description": "Classic vinyl rock beats and draft beer specials.",
+    "location": "Rock Bar Bourbon",
+    "time": "16.10.2026 | 22:00h"
+  },
+  {
+    "id": 84,
+    "category": "Bars",
+    "title": "Rakija Tasting Night",
+    "description": "Sampling aged plum, grape, and herb Macedonian rakija.",
+    "location": "Old Bazaar Hammam Bar",
+    "time": "19.10.2026 | 20:00h"
+  },
+  {
+    "id": 85,
+    "category": "Bars",
+    "title": "Acoustic Guitar Sessions",
+    "description": "Chill pop covers with local acoustic duo.",
+    "location": "Cafe & Bar Intermezzo",
+    "time": "22.10.2026 | 21:00h"
+  },
+  {
+    "id": 86,
+    "category": "Bars",
+    "title": "Gin & Tonic Masterclass Night",
+    "description": "Botanical infuser tasting with specialty gins.",
+    "location": "Bar Brick",
+    "time": "25.10.2026 | 20:30h"
+  },
+  {
+    "id": 87,
+    "category": "Bars",
+    "title": "Karaoke Pop Night",
+    "description": "Open-mic karaoke with prizes for best performance.",
+    "location": "Pub Camelot",
+    "time": "28.10.2026 | 22:00h"
+  },
+  {
+    "id": 88,
+    "category": "Bars",
+    "title": "Deep House Lounge Sessions",
+    "description": "Sunset DJ set with panoramic balcony views.",
+    "location": "Sky Lounge Epinal",
+    "time": "31.10.2026 | 22:30h"
+  },
+  {
+    "id": 89,
+    "category": "Bars",
+    "title": "Irish Pub Quiz Night",
+    "description": "Trivia teams competition with draft stout specials.",
+    "location": "Irish Pub Dublin",
+    "time": "03.11.2026 | 20:00h"
+  },
+  {
+    "id": 90,
+    "category": "Bars",
+    "title": "Salsa & Bachata Social Dance",
+    "description": "Latin dance workshop followed by open floor night.",
+    "location": "Bar Belvedere",
+    "time": "06.11.2026 | 21:00h"
+  },
+  {
+    "id": 91,
+    "category": "Bars",
+    "title": "Whisky Single Malt Night",
+    "description": "Guided tasting of aged Scotch and Irish whiskies.",
+    "location": "Rock Bar Bourbon",
+    "time": "09.11.2026 | 20:30h"
+  },
+  {
+    "id": 92,
+    "category": "Bars",
+    "title": "Funk & Soul Vinyl Party",
+    "description": "Groovy 70s vinyl hits spun by DJ Veteran.",
+    "location": "Bar Čaršija",
+    "time": "12.11.2026 | 22:00h"
+  },
+  {
+    "id": 93,
+    "category": "Bars",
+    "title": "Mulled Wine Autumn Opening",
+    "description": "Hot spiced wine and warm winter drinks.",
+    "location": "Shirok Sokak Patio",
+    "time": "15.11.2026 | 19:00h"
+  },
+  {
+    "id": 94,
+    "category": "Bars",
+    "title": "Electronic Techno Underground",
+    "description": "Minimal techno and underground beats session.",
+    "location": "Club Substation",
+    "time": "18.11.2026 | 23:30h"
+  },
+  {
+    "id": 95,
+    "category": "Bars",
+    "title": "Acoustic Blues & Harmonica",
+    "description": "Live blues performance in an intimate vintage setting.",
+    "location": "Old Town Pub",
+    "time": "21.11.2026 | 21:00h"
+  },
+  {
+    "id": 96,
+    "category": "Bars",
+    "title": "Tequila & Taco Fiesta",
+    "description": "Mexican cocktails and spicy finger food night.",
+    "location": "Lounge Bar Porta",
+    "time": "24.11.2026 | 20:00h"
+  },
+  {
+    "id": 97,
+    "category": "Bars",
+    "title": "Stand-up Comedy Open Mic",
+    "description": "Local comedians deliver live stand-up comedy sets.",
+    "location": "Pub Camelot",
+    "time": "27.11.2026 | 21:00h"
+  },
+  {
+    "id": 98,
+    "category": "Bars",
+    "title": "Indie Pop Chillout Night",
+    "description": "Soft indie pop playlists with specialty warm cider.",
+    "location": "Cafe & Bar Intermezzo",
+    "time": "29.11.2026 | 20:30h"
+  },
+  {
+    "id": 99,
+    "category": "Bars",
+    "title": "Retro 90s Dance Hits",
+    "description": "Throwback Eurodance hits and theme costume party.",
+    "location": "Bar Brick",
+    "time": "02.12.2026 | 22:00h"
+  },
+  {
+    "id": 100,
+    "category": "Bars",
+    "title": "Champagne & Winter Cocktails",
+    "description": "Sparkling wines and mixologist winter cocktails.",
+    "location": "Sky Lounge Epinal",
+    "time": "05.12.2026 | 21:30h"
+  },
+  {
+    "id": 101,
+    "category": "Restaurants",
+    "title": "Pelister Trout Gourmet Evening",
+    "description": "Fresh lake trout paired with Tikveš white wines.",
+    "location": "Restaurant Grne Bitola",
+    "time": "11.10.2026 | 19:30h"
+  },
+  {
+    "id": 102,
+    "category": "Restaurants",
+    "title": "Traditional Tavče Gravče Feast",
+    "description": "Authentic baked beans in clay pots with local sausage.",
+    "location": "Kukla Traditional Tavern",
+    "time": "14.10.2026 | 13:00h"
+  },
+  {
+    "id": 103,
+    "category": "Restaurants",
+    "title": "Ciflik Winery Harvest Dinner",
+    "description": "5-course menu with local wine pairing.",
+    "location": "Ciflik Winery (4km from Bitola)",
+    "time": "17.10.2026 | 20:00h"
+  },
+  {
+    "id": 104,
+    "category": "Restaurants",
+    "title": "Macedonian BBQ & Skopsko Night",
+    "description": "Grilled kebapi and pljeskavica grill special.",
+    "location": "Kafana Rekord",
+    "time": "20.10.2026 | 19:00h"
+  },
+  {
+    "id": 105,
+    "category": "Restaurants",
+    "title": "Italian Pasta & Woodfired Pizza",
+    "description": "Fresh handmade pasta with truffles from Baba Mountain.",
+    "location": "Pizzeria Kus-Kus",
+    "time": "23.10.2026 | 18:30h"
+  },
+  {
+    "id": 106,
+    "category": "Restaurants",
+    "title": "Wild Mushroom Tasting Menu",
+    "description": "Chanterelles and porcini dishes collected from Mt. Pelister.",
+    "location": "Hotel Molika Restaurant",
+    "time": "26.10.2026 | 19:00h"
+  },
+  {
+    "id": 107,
+    "category": "Restaurants",
+    "title": "Old Bazaar Kebapchinca Tour",
+    "description": "Sampling traditional beef and lamb kebaps.",
+    "location": "Destan Old Bazaar",
+    "time": "29.10.2026 | 12:30h"
+  },
+  {
+    "id": 108,
+    "category": "Restaurants",
+    "title": "Seafood & Aegean Delicacies",
+    "description": "Grilled octopus, calamari, and Mediterranean salads.",
+    "location": "Restaurant Korzo",
+    "time": "01.11.2026 | 20:00h"
+  },
+  {
+    "id": 109,
+    "category": "Restaurants",
+    "title": "Slow-Cooked Veal Roast Special",
+    "description": "Tender veal baked in traditional brick ovens.",
+    "location": "Kafana Belvedere",
+    "time": "04.11.2026 | 18:00h"
+  },
+  {
+    "id": 110,
+    "category": "Restaurants",
+    "title": "Artisanal Cheese & Wine Pairing",
+    "description": "Galichnik yellow cheese and Vranec red wines.",
+    "location": "Restaurant Grne",
+    "time": "07.11.2026 | 19:30h"
+  },
+  {
+    "id": 111,
+    "category": "Restaurants",
+    "title": "Sirenje vo Furna Bake Night",
+    "description": "Melted cheese in earthenware dishes with crusty bread.",
+    "location": "Kukla Traditional Tavern",
+    "time": "10.11.2026 | 19:00h"
+  },
+  {
+    "id": 112,
+    "category": "Restaurants",
+    "title": "Balkan Steakhouse Showcase",
+    "description": "Dry-aged ribeye and t-bone steaks cooked over coals.",
+    "location": "Steakhouse Prime",
+    "time": "13.11.2026 | 20:30h"
+  },
+  {
+    "id": 113,
+    "category": "Restaurants",
+    "title": "Vegetarian & Vegan Feast",
+    "description": "Plant-based Macedonian ajvar, pinjur, and roasted peppers.",
+    "location": "Green Bistro Bitola",
+    "time": "16.11.2026 | 18:00h"
+  },
+  {
+    "id": 114,
+    "category": "Restaurants",
+    "title": "Macedonian Pastrmajlija Day",
+    "description": "Traditional oval bread pie baked with salted pork meat.",
+    "location": "Kafana Rekord",
+    "time": "18.11.2026 | 13:00h"
+  },
+  {
+    "id": 115,
+    "category": "Restaurants",
+    "title": "Sweets & Baklava Night",
+    "description": "Traditional Ottoman sweets, kadaif, and Turkish coffee.",
+    "location": "Old Bazaar Sweet Shop",
+    "time": "21.11.2026 | 17:00h"
+  },
+  {
+    "id": 116,
+    "category": "Restaurants",
+    "title": "Asian Fusion & Sushi Night",
+    "description": "Fresh sushi rolls, ramen, and Asian dumplings.",
+    "location": "Bistro Zen",
+    "time": "24.11.2026 | 19:30h"
+  },
+  {
+    "id": 117,
+    "category": "Restaurants",
+    "title": "Game Meat Special Dinner",
+    "description": "Venison and wild boar stew with homemade polenta.",
+    "location": "Hotel Molika Restaurant",
+    "time": "27.11.2026 | 20:00h"
+  },
+  {
+    "id": 118,
+    "category": "Restaurants",
+    "title": "Street Food & Gourmet Burgers",
+    "description": "Smokey smash burgers and seasoned wedge fries.",
+    "location": "Burger Lab Shirok Sokak",
+    "time": "30.11.2026 | 18:30h"
+  },
+  {
+    "id": 119,
+    "category": "Restaurants",
+    "title": "Winter Soup & Chowder Tasting",
+    "description": "Warm veal chorba and fish soups served with garlic bread.",
+    "location": "Kafana Belvedere",
+    "time": "02.12.2026 | 14:00h"
+  },
+  {
+    "id": 120,
+    "category": "Restaurants",
+    "title": "New Year Gala Dinner Preview",
+    "description": "Multi-course festive sampling menu with live music.",
+    "location": "Hotel Epinal Restaurant",
+    "time": "05.12.2026 | 20:00h"
+  }
+]

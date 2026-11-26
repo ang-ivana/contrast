@@ -1,0 +1,48 @@
+@font-face {
+  font-family: "Montserrat";
+  src: url(../fonts/Montserrat-Light.woff2);
+  font-weight: 300;
+}
+
+@font-face {
+  font-family: "Montserrat";
+  src: url(../fonts/Montserrat-Regular.woff2);
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: "Montserrat";
+  src: url(../fonts/Montserrat-SemiBold.woff2);
+  font-weight: 600;
+}
+
+// Fonts
+$font-montserrat: "Montserrat";
+
+// FontWeight
+$fontWeight-light: 300;
+$fontWeight-regular: 400;
+$fontWeight-semiBold: 600;
+
+// FontSize
+$fontSize-title: 36px;
+$fontSize-heading: 24px;
+$fontSize-subHeading: 20px;
+$fontSize-text: 16px;
+$fontSize-subText: 14px;
+
+// Colors
+$color-white: #fff;
+$color-black:#141414;
+$color-purple:#694AFF;
+$color-pink: #FF7FEC;
+$color-orange: #FF5500;
+$color-green:#41DF82;
+
+// Breakpoints
+$grid-breakpoints:("xs": 420px,
+  "s": 560px,
+  "m":768px,
+  "l": 1024px,
+  "xl": 1200px,
+  "xxl": 1400px);

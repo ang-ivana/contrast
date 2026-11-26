@@ -1,0 +1,112 @@
+@use "sass:map";
+@use "sass:list";
+@use "sass:math";
+@use "variables"as *;
+
+// Functions for responsive mixins
+@function breakpoint-next($name, $breakpoints: $grid-breakpoints, $breakpoint-names: map.keys($breakpoints)) {
+  $n: list.index($breakpoint-names, $name);
+
+  @if $n and $n < list.length($breakpoint-names) {
+    @return list.nth($breakpoint-names, $n + 1);
+  }
+
+  @return null;
+}
+
+@function breakpoint-min($name, $breakpoints: $grid-breakpoints) {
+  $min: map.get($breakpoints, $name);
+
+  @if $min !=0 {
+    @return $min;
+  }
+
+  @return null;
+}
+
+@function breakpoint-max($name, $breakpoints: $grid-breakpoints) {
+  $max: map.get($breakpoints, $name);
+
+  @if $max {
+    @return $max;
+  }
+
+  @return null;
+}
+
+@function breakpoint-infix($name, $breakpoints: $grid-breakpoints) {
+  @if breakpoint-min($name, $breakpoints)==null {
+    @return "";
+  }
+
+  @return "#{$name}";
+}
+
+// Responsive mixins
+@mixin media-up($name, $breakpoints: $grid-breakpoints) {
+  $min: breakpoint-min($name, $breakpoints);
+
+  @if $min {
+    @media (min-width: $min) {
+      @content;
+    }
+  }
+
+  @else {
+    @content;
+  }
+}
+
+@mixin media-down($name, $breakpoints: $grid-breakpoints) {
+  $max: breakpoint-max($name, $breakpoints);
+
+  @if $max {
+    @media (max-width: $max) {
+      @content;
+    }
+  }
+}
+
+@mixin media-between($lower, $upper, $breakpoints: $grid-breakpoints) {
+  $min: breakpoint-min($lower, $breakpoints);
+  $max: breakpoint-max($upper, $breakpoints);
+
+  @if $min !=null and $max !=null {
+    @media (min-width: $min) and (max-width: $max) {
+      @content;
+    }
+  }
+
+  @else if $max==null {
+    @include media-up($lower, $breakpoints) {
+      @content;
+    }
+  }
+
+  @else if $min==null {
+    @include media-down($upper, $breakpoints) {
+      @content;
+    }
+  }
+}
+
+//Useful mixins
+@mixin flexbox($display: flex, $direction: row, $justifyContent: null, $alignItems: null, $wrap: nowrap) {
+  display: $display;
+  flex-direction: $direction;
+  justify-content: $justifyContent;
+  align-items: $alignItems;
+  flex-wrap: $wrap;
+}
+
+@mixin textLines ($height: auto, $lines) {
+  height: $height;
+  overflow: hidden;
+  display: block;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  text-overflow: ellipsis;
+  white-space: normal;
+  -webkit-line-clamp: $lines;
+  word-wrap: break-word;
+}

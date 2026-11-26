@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contrast</title>
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="icon" href="img/logo-icon.png">
+</head>
+
+<body>
+  <header class="main-padding header">
+    <a href="index.html" class="logo-link">
+      <img src="img/logo-white.svg" alt="logo" class="logo">
+    </a>
+    <button class="burger-btn mobile-only">
+      <img src="img/burger-btn.svg" alt="burger-btn">
+    </button>
+    <nav class="nav-bar">
+      <button class="burger-close mobile-only">
+        <img src="img/close-square.svg" alt="close burger">
+      </button>
+      <a href="#" class="link-hover nav-item"><span data-text="Todays events">Todays events</span></a>
+      <a href="#" class="link-hover nav-item"><span data-text="Most Popular">Most Popular</span></a>
+      <a href="#" class="link-hover nav-item"><span data-text="Plan ahead">Plan ahead</span></a>
+      <button class="categories-btn btn primary-btn nav-item"><span>Categories</span>
+        <img src="img/arrow-right.svg" alt="arrow">
+      </button>
+      <div class="theme-btn nav-item"><span class="toggle-btn"></span></div>
+      <div class="categories">
+        <ul class="categories-list">
+          <li class="categories-item link-hover">
+            <a href="#music"><span>Music</span></a>
+          </li>
+          <li class="categories-item link-hover">
+            <a href="#sports"><span>Sports</span></a>
+          </li>
+          <li class="categories-item link-hover">
+            <a href="#art"><span>Art</span></a>
+          </li>
+          <li class="categories-item link-hover">
+            <a href="#tech"> <span>Tech</span></a>
+          </li>
+          <li class="categories-item link-hover">
+            <a href="#bars"><span>Bars</span></a></li>
+          <li class="categories-item link-hover">
+            <a href="#restaurants"><span>Restaurants</span></a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-img">
+        <img src="img/hero-party-light.png" alt="party">
+        <img src="img/hero-art-light.png" alt="art">
+      </div>
+      <div class="hero-info">
+        <h1>What is happpening in town?</h1>
+        <form class="search-form">
+          <input type="search" name="search" id="search" placeholder="Search event...">
+          <button class="search-btn"><img src="img/search-normal.svg" alt="search"></button>
+        </form>
+        <div class="search-resaults">
+          <div class="search-resaults-item">
+            <span>Aleksandra Janeva</span>
+            <button class="btn primary-btn"><span>Buy Ticket</span></button>
+            <button class="btn secondary-btn more-info-btn"><span>More Info</span></button>
+            <div class="more-info">
+              <h2 class="event-title">Aleksandra Janeva</h2>
+              <span class="event-description"><img src="img/message-text.svg" alt="desc">Concert style - all songs
+                macedonian.</span>
+              <span class="event-location"><img src="img/location.svg" alt="location">Heraklea</span>
+              <span class="event-time"><img src="img/timer.svg" alt="time">10.10.2026 | 20:00h</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="bars" class="events-section">
+      <h2>Bars</h2>
+      <div class="events-container"></div>
+      <div class="slider-dots"></div>
+    </section>
+    <section id="restaurants" class="events-section">
+      <h2>Restaurants</h2>
+      <div class="events-container"></div>
+      <div class="slider-dots"></div>
+    </section>
+    <section id="music" class="events-section">
+      <h2>Music</h2>
+      <div class="events-container"></div>
+      <div class="slider-dots"></div>
+    </section>
+    <section id="sports" class="events-section">
+      <h2>Sports</h2>
+      <div class="events-container"></div>
+      <div class="slider-dots"></div>
+    </section>
+    <section id="art" class="events-section">
+      <h2>Art</h2>
+      <div class="events-container"></div>
+      <div class="slider-dots"></div>
+    </section>
+    <section id="tech" class="events-section">
+      <h2>Tech</h2>
+      <div class="events-container"></div>
+      <div class="slider-dots"></div>
+    </section>
+  </main>
+  <footer class="main-padding">
+    <div class="footer-top">
+      <div class="footer-top-item">
+        <img src="img/logo-white.svg" alt="logo" class="logo">
+        <span>Discover.Explore.Experience.</span>
+        <p>Your go-to platform for the best events in town - from concerts to food and tech.</p>
+        <div class="socials">
+          <a href="#" class="socials-item">
+            <img src="img/instagram.svg" alt="instagram">
+          </a>
+          <a href="#" class="socials-item">
+            <img src="img/facebook.svg" alt="facebook">
+          </a>
+          <a href="#" class="socials-item">
+            <img src="img/x.svg" alt="X">
+          </a>
+          <a href="#" class="socials-item">
+            <img src="img/youtube.svg" alt="youtube">
+          </a>
+        </div>
+      </div>
+      <div class="footer-top-item">
+        <h2>Quick Links</h2>
+        <div class="footer-links">
+          <a href="#" class="link-hover"><span>Todays events</span></a>
+          <a href="#" class="link-hover"><span>Most Popular</span></a>
+          <a href="#" class="link-hover"><span>Plan Ahead</span></a>
+          <a href="#" class="link-hover"><span>About</span></a>
+        </div>
+      </div>
+      <div class="footer-top-item">
+        <h2>Categories</h2>
+        <div class="footer-links">
+          <a href="#music" class="link-hover"><span>Music</span></a>
+          <a href="#sports" class="link-hover"><span>Sports</span></a>
+          <a href="#art" class="link-hover"><span>Art</span></a>
+          <a href="#tech" class="link-hover"><span>Tech</span></a>
+          <a href="#bars" class="link-hover"><span>Bars</span></a>
+          <a href="#restaurants" class="link-hover"><span>Restaurants</span></a>
+        </div>
+      </div>
+      <div class="footer-top-item">
+        <h2>Stay in the loop</h2>
+        <p>Get the latest events and offers straight to your inbox.</p>
+        <form>
+          <input type="text" name="newsletter" id="newsletter" placeholder="Your email address">
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-rights"> ©<span class="year">2026</span>.All rights reserved.</p>
+      <div class="footer-policies">
+        <a href="#" class="link-hover"><span>Privacy Policy</span></a>
+        <a href="#" class="link-hover"><span>Terms of Service</span></a>
+        <a href="#" class="link-hover"><span>Contact</span></a>
+      </div>
+    </div>
+  </footer>
+  <script src="main.js"></script>
+</body>
+
+</html>
