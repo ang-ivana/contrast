@@ -79,32 +79,32 @@
         </div>
       </div>
     </section>
-    <section id="bars" class="events-section">
+    <section id="bars" class="events-section main-padding">
       <h2>Bars</h2>
       <div class="events-container"></div>
       <div class="slider-dots"></div>
     </section>
-    <section id="restaurants" class="events-section">
+    <section id="restaurants" class="events-section main-padding">
       <h2>Restaurants</h2>
       <div class="events-container"></div>
       <div class="slider-dots"></div>
     </section>
-    <section id="music" class="events-section">
+    <section id="music" class="events-section main-padding">
       <h2>Music</h2>
       <div class="events-container"></div>
       <div class="slider-dots"></div>
     </section>
-    <section id="sports" class="events-section">
+    <section id="sports" class="events-section main-padding">
       <h2>Sports</h2>
       <div class="events-container"></div>
       <div class="slider-dots"></div>
     </section>
-    <section id="art" class="events-section">
+    <section id="art" class="events-section main-padding">
       <h2>Art</h2>
       <div class="events-container"></div>
       <div class="slider-dots"></div>
     </section>
-    <section id="tech" class="events-section">
+    <section id="tech" class="events-section main-padding">
       <h2>Tech</h2>
       <div class="events-container"></div>
       <div class="slider-dots"></div>
@@ -132,7 +132,7 @@
         </div>
       </div>
       <div class="footer-top-item">
-        <h2>Quick Links</h2>
+        <h2 class="arrow-dropdown">Quick Links <img src="img/arrow-right.svg" alt="arrow" class="footer-arrow mobile-only"></h2>
         <div class="footer-links">
           <a href="#" class="link-hover"><span>Todays events</span></a>
           <a href="#" class="link-hover"><span>Most Popular</span></a>
@@ -141,7 +141,7 @@
         </div>
       </div>
       <div class="footer-top-item">
-        <h2>Categories</h2>
+        <h2 class="arrow-dropdown">Categories <img src="img/arrow-right.svg" alt="arrow" class="footer-arrow mobile-only"></h2>
         <div class="footer-links">
           <a href="#music" class="link-hover"><span>Music</span></a>
           <a href="#sports" class="link-hover"><span>Sports</span></a>
@@ -154,9 +154,10 @@
       <div class="footer-top-item">
         <h2>Stay in the loop</h2>
         <p>Get the latest events and offers straight to your inbox.</p>
-        <form>
-          <input type="text" name="newsletter" id="newsletter" placeholder="Your email address">
+        <form id="newsletterForm">
+          <input type="email" name="newsletter" id="newsletter" placeholder="Your email address" required>
         </form>
+        <p id="newsletterMessage">Email is required.</p>
       </div>
     </div>
     <div class="footer-bottom">

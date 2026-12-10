@@ -1,4 +1,4 @@
-@use "mixins"as*;
+@use "mixins"as *;
 @use "reset"as *;
 @use "variables"as *;
 
@@ -14,6 +14,16 @@ body {
 .main-padding {
   padding-left: 50px;
   padding-right: 50px;
+
+  @include media-down(m) {
+    padding-left: 30px;
+    padding-right: 30px;
+  }
+
+  @include media-down(s) {
+    padding-left: 15px;
+    padding-right: 15px;
+  }
 }
 
 .mobile-only {
@@ -50,11 +60,9 @@ body {
     width: 100%;
     bottom: 0;
     transform: translateX(-100%);
-    transition: transform .5s ease-in-out;
+    transition: transform 0.5s ease-in-out;
     cursor: pointer;
   }
-
-
 
   span {
     z-index: 1;
@@ -70,20 +78,20 @@ body {
       overflow: hidden;
       white-space: nowrap;
       color: $color-orange;
-      transition: width .5s ease-in-out;
+      transition: width 0.5s ease-in-out;
     }
   }
 
   &:hover {
     &:before {
       transform: translateX(0);
-      transition: transform .5s ease-in-out;
+      transition: transform 0.5s ease-in-out;
     }
 
     span {
       &:after {
         width: 100%;
-        transition: width .5s ease-in-out;
+        transition: width 0.5s ease-in-out;
       }
     }
   }
@@ -114,13 +122,13 @@ body {
     width: 100%;
     height: 100%;
     transform: translateY(-100%);
-    transition: transform .5s ease-in-out;
+    transition: transform 0.5s ease-in-out;
   }
 
   &:hover {
     &:before {
       transform: translateY(0);
-      transition: transform .5s ease-in-out;
+      transition: transform 0.5s ease-in-out;
     }
   }
 
@@ -138,35 +146,47 @@ body {
     border: 2px solid $color-purple;
 
     &:before {
-      transform: translateX(100%)translateY(100%);
-      transition: transform .5s ease-in-out;
+      transform: translateX(100%) translateY(100%);
+      transition: transform 0.5s ease-in-out;
       background-color: $color-purple;
     }
 
     span {
       color: $color-purple;
       z-index: 1;
-      transition: all .5s;
+      transition: all 0.5s;
     }
 
     &:hover {
       span {
         color: $color-white;
-        transition: all .5s;
+        transition: all 0.5s;
       }
 
       &:before {
-        transform: translateX(0)translateY(0);
-        transition: transform .5s ease-in-out;
+        transform: translateX(0) translateY(0);
+        transition: transform 0.5s ease-in-out;
       }
     }
   }
+}
 
+h2 {
+  font-size: $fontSize-subHeading;
+  font-weight: $fontWeight-semiBold;
+  margin-top: 30px;
+  margin-bottom: 15px;
+}
+
+h3 {
+  font-weight: $fontWeight-semiBold;
+  letter-spacing: 0.5px;
+  margin-bottom: 10px;
 }
 
 .categories-btn {
   img {
-    transition: transform .5s ease-in-out;
+    transition: transform 0.5s ease-in-out;
     filter: brightness(0) saturate(100%) invert(0%) sepia(25%) saturate(213%) hue-rotate(3deg) brightness(91%) contrast(84%);
   }
 }
@@ -184,7 +204,7 @@ body {
   top: 0;
   left: 0;
   width: 100%;
-  transition: transform .5s ease-in-out;
+  transition: transform 0.5s ease-in-out;
 
   &.js-header {
     transform: translateY(-100%);
@@ -215,10 +235,9 @@ body {
     background-color: $color-black;
     max-height: 0;
     height: 0;
-    transition: max-height .5s ease-in-out;
+    transition: max-height 0.5s ease-in-out;
     overflow: hidden;
     overflow-y: auto;
-
 
     .categories-item {
       margin: 0 30px;
@@ -227,14 +246,12 @@ body {
       padding-bottom: 5px;
       cursor: pointer;
       width: fit-content;
-
     }
 
     &.js-categories {
       max-height: 300px;
       height: fit-content;
-      transition: max-height .5s ease-in-out;
-
+      transition: max-height 0.5s ease-in-out;
     }
   }
 
@@ -252,14 +269,14 @@ body {
       width: 20px;
       background-color: $color-black;
       transform: translateX(0);
-      transition: all .5s ease-in-out;
+      transition: all 0.5s ease-in-out;
     }
 
     &.active {
       span {
         background-color: $color-white;
         transform: translateX(calc(100% + 4px));
-        transition: all .5s ease-in-out;
+        transition: all 0.5s ease-in-out;
       }
     }
   }
@@ -267,12 +284,12 @@ body {
   .js-categoriesBtn {
     img {
       transform: rotate(90deg);
-      transition: transform .5s ease-in-out;
+      transition: transform 0.5s ease-in-out;
     }
 
     &:before {
       transform: translateY(0);
-      transition: transform .5s ease-in-out;
+      transition: transform 0.5s ease-in-out;
     }
   }
 
@@ -290,22 +307,22 @@ body {
       align-items: flex-start;
       padding: 30px;
       transform: translateX(100%);
-      transition: transform .5s ease-in-out;
+      transition: transform 0.5s ease-in-out;
       overflow-y: auto;
       align-content: flex-start;
 
       &.js-navBar {
         transform: translateX(0);
-        transition: transform .5s ease-in-out;
+        transition: transform 0.5s ease-in-out;
       }
 
       .nav-item {
         transform: translateX(100%);
-        transition: transform .7s ease-in-out;
+        transition: transform 0.7s ease-in-out;
 
         &.js-show {
           transform: translateX(0);
-          transition: transform .3s ease-in-out;
+          transition: transform 0.3s ease-in-out;
         }
 
         &.link-hover {
@@ -361,6 +378,7 @@ body {
     max-width: 50%;
     right: 10%;
     padding: 30px;
+    top: 30dvh;
 
     @include flexbox($direction: column);
     gap: 10px;
@@ -376,10 +394,8 @@ body {
 
         &::placeholder {
           color: $color-black;
-          opacity: .7;
+          opacity: 0.7;
         }
-
-
       }
 
       .search-btn {
@@ -415,10 +431,17 @@ body {
           max-height: 0;
           height: 0;
           overflow: hidden;
+          transition: max-height 0.5s ease-in-out;
 
           span {
             @include flexbox($alignItems: center);
             gap: 5px;
+          }
+
+          &.js-sr-info {
+            max-height: 300px;
+            height: 100%;
+            transition: max-height 0.5s ease-in-out;
           }
         }
       }
@@ -427,32 +450,57 @@ body {
     img {
       filter: brightness(0) saturate(100%) invert(100%) sepia(0%) saturate(5998%) hue-rotate(42deg) brightness(129%) contrast(109%);
     }
+
+    @include media-down(m) {
+      max-width: 100%;
+      right: auto;
+      width: 80%;
+    }
   }
 }
 
 .events-section {
-  width: 100%;
+  width: calc(100% - 100px);
   overflow: hidden;
+  margin: 0 auto;
 
   .events-slider-track {
     display: flex;
     width: 100%;
-    transition: transform .5s ease-in-out;
+    transition: transform 0.5s ease-in-out;
     will-change: transform;
 
     .event-card {
-      flex: 0 0 20%;
+      flex: 0 0 33.333%;
       min-width: 0;
       box-sizing: border-box;
-      padding: 0 10px;
+      padding: 10px;
       display: flex;
       gap: 10px;
       flex-direction: column;
+      background-color: $color-white;
+
+
+      .event-card-info {
+        @include flexbox($direction: column, $alignItems: flex-start);
+        gap: 5px;
+
+        span {
+          @include flexbox($alignItems:center);
+          gap: 5px;
+          color: $color-black;
+
+        }
+
+        h3 {
+          color: $color-black;
+        }
+      }
     }
 
     @include media-down(l) {
       .event-card {
-        flex: 0 0 33.333%;
+        flex: 0 0 50%;
       }
     }
 
@@ -476,15 +524,149 @@ body {
       height: 15px;
       border-radius: 50%;
       background-color: $color-purple;
-      opacity: .7;
+      opacity: 0.7;
       cursor: pointer;
-      transition: opacity .5s ease;
+      transition: opacity 0.5s ease;
 
       &.active {
         opacity: 1;
-        transition: opacity .5s ease;
+        transition: opacity 0.5s ease;
       }
     }
+  }
+
+  .events-container {
+    margin: 15px 0 30px;
+
+    .event-card {
+      margin-right: 30px;
+    }
+  }
+
+  @include media-down(m) {
+    width: calc(100% - 60px);
+
+    .events-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+    }
+
+    .slider-dots {
+      display: none;
+    }
+  }
+
+  @include media-down(s) {
+    width: calc(100% - 30px);
+  }
+}
+
+footer {
+  padding-top: 30px;
+  padding-bottom: 15px;
+
+  .footer-top {
+    @include flexbox($alignItems: flex-start);
+    gap: 30px;
+
+    &-item {
+      @include flexbox($direction: column);
+      gap: 15px;
+      max-width: 25%;
+      width: 100%;
+
+      h2 {
+        margin-top: 10px;
+      }
+
+      .footer-links {
+        @include flexbox($direction: column, $alignItems: flex-start);
+        gap: 10px;
+
+      }
+      .socials {
+        @include flexbox($alignItems: center);
+        gap: 15px;
+        img {
+          max-height: 24px;
+          width: auto;
+        }
+      }
+    }
+  }
+  .footer-bottom {
+    @include flexbox($alignItems: center, $justifyContent: flex-end);
+    padding-top: 30px;
+    .footer-rights {
+      font-size: $fontSize-subText;
+      margin-right: 15px;
+    }
+    .footer-policies {
+      font-size: $fontSize-subText;
+      @include flexbox;
+      gap: 15px;
+    }
+  }
+  @include media-down(m) {
+.footer-top {
+  flex-direction: column;
+  &-item {
+    width: 100%;
+    max-width: 100%;
+
+  &:first-of-type {
+align-items: center;
+justify-content: center;
+text-align: center;
+  }
+
+  h2 {
+    display: flex;
+   justify-content: space-between;
+   align-items: center;
+   gap: 15px;
+
+   img {
+    transform: rotate(90deg);
+    filter: brightness(0) saturate(100%) invert(100%) sepia(100%) saturate(0%) hue-rotate(101deg) brightness(104%) contrast(102%);
+   transition: transform .5s ease-in-out;
+  }
+  }
+.footer-links {
+  max-height: 0;
+  height: 0;
+  overflow: hidden;
+  transition: max-height .5s ease-in-out;
+}
+  .js-arrow-dropdown {
+    img {
+      transform: rotate(270deg);
+      transition: transform .5s ease-in-out;
+    }
+  }
+  .js-footer-links {
+    max-height: 200px;
+    height: 100%;
+    transition: max-height .5s ease-in-out;
+  }
+  }
+}
+.footer-bottom {
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  flex-wrap: wrap;
+  gap: 15px;
+
+  .footer-policies {
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+  }
+}
+
   }
 }
 
@@ -520,6 +702,10 @@ body {
 
       img {
         filter: brightness(0) saturate(100%) invert(0%) sepia(0%) saturate(3309%) hue-rotate(244deg) brightness(103%) contrast(85%);
+      }
+
+      .search-resaults {
+        background-color: $color-white;
       }
     }
 
