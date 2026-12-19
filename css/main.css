@@ -53,6 +53,10 @@ body {
   background-color: #141414;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 .main-padding {
   padding-left: 50px;
   padding-right: 50px;
@@ -423,6 +427,7 @@ h3 {
   width: 100%;
   left: 0;
   padding: 0 15px;
+  z-index: 5;
 }
 .hero .hero-info .search-resaults-item {
   border-bottom: 2px solid #694AFF;
@@ -491,6 +496,7 @@ h3 {
   gap: 10px;
   flex-direction: column;
   background-color: #fff;
+  box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
 }
 .events-section .events-slider-track .event-card .event-card-info {
   display: flex;
@@ -625,6 +631,13 @@ footer .footer-bottom .footer-policies {
   flex-direction: row;
   flex-wrap: nowrap;
   gap: 15px;
+}
+footer #newsletterForm {
+  padding: 5px 10px;
+  border-bottom: 2px solid #FF5500;
+}
+footer #newsletterForm input {
+  width: 100%;
 }
 @media (max-width: 768px) {
   footer .footer-top {
