@@ -11,6 +11,10 @@ body {
   background-color: $color-black;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 .main-padding {
   padding-left: 50px;
   padding-right: 50px;
@@ -412,6 +416,7 @@ h3 {
       width: 100%;
       left: 0;
       padding: 0 15px;
+      z-index: 5;
 
       &-item {
         border-bottom: 2px solid $color-purple;
@@ -479,7 +484,7 @@ h3 {
       gap: 10px;
       flex-direction: column;
       background-color: $color-white;
-
+      box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
 
       .event-card-info {
         @include flexbox($direction: column, $alignItems: flex-start);
@@ -607,6 +612,13 @@ footer {
       font-size: $fontSize-subText;
       @include flexbox;
       gap: 15px;
+    }
+  }
+  #newsletterForm  {
+    padding: 5px 10px;
+    border-bottom: 2px solid $color-orange;
+    input {
+      width: 100%;
     }
   }
   @include media-down(m) {

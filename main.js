@@ -3,28 +3,9 @@ const burgerBtn = document.querySelector(".burger-btn");
 const navBar = document.querySelector(".nav-bar");
 const navItem = document.querySelectorAll(".nav-item");
 const burgerClose = document.querySelector(".burger-close");
+const categoriesItem = document.querySelectorAll(".categories-item");
 const body = document.body;
 
-burgerBtn.addEventListener("click", () => {
-  navBar.classList.add("js-navBar");
-  body.classList.add("js-fixed");
-  if (navBar.classList.contains("js-navBar")) {
-    navItem.forEach((item, index) => {
-      item.classList.remove("js-show");
-      setTimeout(() => {
-        item.classList.add("js-show");
-      }, index * 150);
-    });
-  } else {
-    navItem.forEach((item) => {
-      item.classList.remove("js-show");
-    });
-  }
-});
-burgerClose.addEventListener("click", () => {
-  navBar.classList.remove("js-navBar");
-  body.classList.remove("js-fixed");
-});
 
 // Logo switch
 const logos = document.querySelectorAll(".logo");
@@ -90,6 +71,27 @@ async function loadEvents() {
     console.error("Failed to load events:", error);
   }
 }
+function renderSectionEvents(sectionId, sectionEvents) {
+  const section = document.getElementById(sectionId);
+  const container = section.querySelector(".events-container");
+  const dotsContainer = section.querySelector(".slider-dots");
+  container.innerHTML = "";
+  dotsContainer.innerHTML= "";
+  sectionEvents.forEach((event) => {
+    const eventCard = document.createElement("div");
+    eventCard.classList.add("event-card");
+    eventCard.innerHTML = `
+    <div class="event-card-info">
+     <h3 class="event-title">${event.title}</h3>
+     <span class="event-description"><img src="img/message-text.svg" alt="desc">${event.description}</span>
+     <span class="event-location"><img src="img/location.svg" alt="location">${event.location}</span>
+     <span class="event-time"><img src="img/timer.svg" alt="time">${event.time}</span>
+     <button class="btn primary-btn"><span>Buy Ticket</span></button>
+    </div>
+    `;
+    sliderTrack.appendChild(eventCard)
+  })
+}
 // Category Events
 function renderCategoryEvents() {
   const sections = document.querySelectorAll(".events-section");
@@ -108,15 +110,7 @@ function renderCategoryEvents() {
     categoryEvents.forEach((event) => {
       const eventCard = document.createElement("div");
       eventCard.classList.add("event-card");
-      eventCard.innerHTML += `
-        <div class="event-card-info">
-         <h3 class="event-title">${event.title}</h3>
-         <span class="event-description"><img src="img/message-text.svg" alt="desc">${event.description}</span>
-         <span class="event-location"><img src="img/location.svg" alt="location">${event.location}</span>
-         <span class="event-time"><img src="img/timer.svg" alt="time">${event.time}</span>
-         <button class="btn primary-btn"><span>Buy Ticket</span></button>
-        </div>
-        `;
+
       sliderTrack.appendChild(eventCard);
     });
     container.appendChild(sliderTrack);
@@ -405,4 +399,50 @@ if(!arrowDropdown || !footerLinks) return;
        "Something went wrong. Please try again.";
    }
  });
- 
+
+ //Burger menu 
+ burgerBtn.addEventListener("click", () => {
+  navBar.classList.add("js-navBar");
+  body.classList.add("js-fixed");
+  if (navBar.classList.contains("js-navBar")) {
+    navItem.forEach((item, index) => {
+      item.classList.remove("js-show");
+      setTimeout(() => {
+        item.classList.add("js-show");
+      }, index * 150);
+    });
+  } else {
+    navItem.forEach((item) => {
+      item.classList.remove("js-show");
+    });
+  }
+});
+// burgerClose.addEventListener("click", () => {
+//   navBar.classList.remove("js-navBar");
+//   body.classList.remove("js-fixed");
+// });
+
+function closeBurger() {
+  navBar.classList.remove("js-navBar");
+  body.classList.remove("js-fixed");
+  navItem.forEach(item => item.classList.remove("js-show"));
+  categories.classList.remove("js-categories");
+categoriesBtn.classList.remove("js-categoriesBtn");
+}
+
+document.addEventListener("click", (e) => {
+  if (!navBar.contains(e.target) && !burgerBtn.contains(e.target)) {
+    closeBurger();
+  }
+})
+navItem.forEach(item => {
+  if(item !== categoriesBtn && !categoriesBtn.contains(item)) {
+    item.addEventListener("click", closeBurger);
+  }
+});
+
+categoriesItem.forEach(item => {
+  item.addEventListener("click", closeBurger);
+});
+
+burgerClose.addEventListener("click", closeBurger)
