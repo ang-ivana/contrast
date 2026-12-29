@@ -1,13 +1,91 @@
-// Burger Btn
+// Header and Nav
+const body = document.body;
 const burgerBtn = document.querySelector(".burger-btn");
 const navBar = document.querySelector(".nav-bar");
-const navItem = document.querySelectorAll(".nav-item");
+const navItems = document.querySelectorAll(".nav-item");
 const burgerClose = document.querySelector(".burger-close");
-const categoriesItem = document.querySelectorAll(".categories-item");
-const body = document.body;
+const categoriesItems = document.querySelectorAll(".categories-item");
+const categoriesBtn = document.querySelector(".categories-btn");
+const categories = document.querySelector(".categories");
+const header = document.querySelector(".header");
 
+function closeBurger() {
+  navBar?.classList.remove("js-navBar");
+  body.classList.remove("js-fixed");
+  navItems.forEach((item) => item.classList.remove("js-show"));
+  categories?.classList.remove("js-categories");
+  categoriesBtn?.classList.remove("js-categoriesBtn");
+}
 
-// Logo switch
+burgerBtn?.addEventListener("click", () => {
+  navBar?.classList.add("js-navBar");
+  body.classList.add("js-fixed");
+
+  navItems.forEach((item, index) => {
+    item.classList.remove("js-show");
+    setTimeout(() => item.classList.add("js-show"), index * 150);
+  });
+});
+
+burgerClose?.addEventListener("click", closeBurger);
+
+document.addEventListener("click", (event) => {
+  if (
+    navBar &&
+    burgerBtn &&
+    !navBar.contains(event.target) &&
+    !burgerBtn.contains(event.target)
+  ) {
+    closeBurger();
+  }
+});
+
+navItems.forEach((item) => {
+  if (item !== categoriesBtn) item.addEventListener("click", closeBurger);
+});
+categoriesItems.forEach((item) => item.addEventListener("click", closeBurger));
+
+// Categories dropdown
+categoriesBtn?.addEventListener("click", (event) => {
+  event.stopPropagation();
+  categories?.classList.toggle("js-categories");
+  categoriesBtn.classList.toggle("js-categoriesBtn");
+});
+
+document.addEventListener("click", (event) => {
+  if (
+    categories &&
+    categoriesBtn &&
+    !categories.contains(event.target) &&
+    !categoriesBtn.contains(event.target)
+  ) {
+    categories.classList.remove("js-categories");
+    categoriesBtn.classList.remove("js-categoriesBtn");
+  }
+});
+
+// Hide/Show header on scroll
+
+let lastScroll = 0;
+window.addEventListener("scroll", () => {
+  if (!header) return;
+
+  categories?.classList.remove("js-categories");
+  categoriesBtn?.classList.remove("js-categoriesBtn");
+
+  const currentScroll = window.scrollY;
+  if (currentScroll <= 0) {
+    header.classList.remove("js-header");
+    lastScroll = 0;
+    return;
+  }
+
+  header.classList.toggle("js-header", currentScroll > lastScroll);
+  lastScroll = currentScroll;
+});
+
+// Theme & Logo
+
 const logos = document.querySelectorAll(".logo");
 function changeLogo() {
   logos.forEach((logo) => {
@@ -16,433 +94,354 @@ function changeLogo() {
       : "img/logo-white.svg";
   });
 }
-// Categories
-const categoriesBtn = document.querySelector(".categories-btn");
-const categories = document.querySelector(".categories");
-categoriesBtn.addEventListener("click", (e) => {
-  e.stopPropagation();
-  categories.classList.toggle("js-categories");
-  categoriesBtn.classList.toggle("js-categoriesBtn");
-});
-document.addEventListener("click", (e) => {
-  if (!categories.contains(e.target) && !categoriesBtn.contains(e.target)) {
-    categories.classList.remove("js-categories");
-    categoriesBtn.classList.remove("js-categoriesBtn");
-  }
+
+document.querySelector(".theme-btn")?.addEventListener("click", () => {
+  body.classList.toggle("light-mode");
+  changeLogo();
 });
 
-// Header
-const header = document.querySelector(".header");
-let lastScroll = 0;
-window.addEventListener("scroll", () => {
-  categories.classList.remove("js-categories");
-  categoriesBtn.classList.remove("js-categoriesBtn");
-  const currentScroll = window.scrollY;
-  if (currentScroll <= 0) {
-    header.classList.remove("js-header");
-    lastScroll = 0;
-    return;
-  }
-  if (currentScroll > lastScroll) {
-    header.classList.add("js-header");
-  } else {
-    header.classList.remove("js-header");
-  }
-  lastScroll = currentScroll;
-});
 
-// Parse JSON Elements
+// Events
+
 let events = [];
+
 const searchInput = document.getElementById("search");
 const searchBtn = document.querySelector(".search-btn");
-const searchResaults = document.querySelector(".search-resaults");
-const categoryItems = document.querySelectorAll(".categories-item");
+const searchResults = document.querySelector(".search-resaults");
 
 async function loadEvents() {
   try {
     const response = await fetch("./events.json");
-    if (!response.ok) {
-      throw new Error(`HTTP error! status: ${response.status}`);
-    }
+    if (!response.ok) throw new Error(`HTTP error! status: ${response.status}`);
+
     events = await response.json();
-    renderCategoryEvents();
-    searchResaults.innerHTML = "";
+    renderAllSections();
+    if (searchResults) searchResults.innerHTML = "";
   } catch (error) {
     console.error("Failed to load events:", error);
   }
 }
+// Event Card
+
+function createEventCard(event) {
+  const card = document.createElement("div");
+  card.classList.add("event-card");
+
+  card.innerHTML = `
+    <div class="event-card-info">
+      <h3 class="event-title">${event.title}</h3>
+      <span class="event-description">
+        <img src="img/message-text.svg" alt="Description">
+        ${event.description}
+      </span>
+      <span class="event-location">
+        <img src="img/location.svg" alt="Location">
+        ${event.location}
+      </span>
+      <span class="event-time">
+        <img src="img/timer.svg" alt="Time">
+        ${event.time}
+      </span>
+      <button class="btn primary-btn" type="button"><span>Buy Ticket</span></button>
+    </div>
+  `;
+  return card;
+}
+
+// Render Section and Slider
+
 function renderSectionEvents(sectionId, sectionEvents) {
   const section = document.getElementById(sectionId);
+  if (!section) return;
+
   const container = section.querySelector(".events-container");
   const dotsContainer = section.querySelector(".slider-dots");
-  container.innerHTML = "";
-  dotsContainer.innerHTML= "";
-  sectionEvents.forEach((event) => {
-    const eventCard = document.createElement("div");
-    eventCard.classList.add("event-card");
-    eventCard.innerHTML = `
-    <div class="event-card-info">
-     <h3 class="event-title">${event.title}</h3>
-     <span class="event-description"><img src="img/message-text.svg" alt="desc">${event.description}</span>
-     <span class="event-location"><img src="img/location.svg" alt="location">${event.location}</span>
-     <span class="event-time"><img src="img/timer.svg" alt="time">${event.time}</span>
-     <button class="btn primary-btn"><span>Buy Ticket</span></button>
-    </div>
-    `;
-    sliderTrack.appendChild(eventCard)
-  })
-}
-// Category Events
-function renderCategoryEvents() {
-  const sections = document.querySelectorAll(".events-section");
-  sections.forEach((section) => {
-    const category = section.id.toLowerCase();
-    const container = section.querySelector(".events-container");
-    const dotsContainer = section.querySelector(".slider-dots");
-    if (!container || !dotsContainer) return;
-    container.innerHTML = "";
-    dotsContainer.innerHTML = "";
-    const sliderTrack = document.createElement("div");
-    sliderTrack.classList.add("events-slider-track");
-    const categoryEvents = events.filter(
-      (event) => event.category.trim().toLowerCase() === category
-    );
-    categoryEvents.forEach((event) => {
-      const eventCard = document.createElement("div");
-      eventCard.classList.add("event-card");
+  if (!container || !dotsContainer) return;
 
-      sliderTrack.appendChild(eventCard);
-    });
-    container.appendChild(sliderTrack);
-    createSlider(container, sliderTrack, dotsContainer, categoryEvents.length);
+  container.innerHTML = "";
+  dotsContainer.innerHTML = "";
+
+  if (sectionEvents.length === 0) {
+    container.innerHTML = '<p class="no-events">No events available yet.</p>';
+    return;
+  }
+
+  const sliderTrack = document.createElement("div");
+  sliderTrack.classList.add("events-slider-track");
+
+  sectionEvents.forEach((event) => {
+    sliderTrack.appendChild(createEventCard(event));
+  });
+
+  container.appendChild(sliderTrack);
+  createSlider(container, sliderTrack, dotsContainer, sectionEvents.length);
+}
+
+function renderAllSections() {
+  const curatedSectionIds = ["todaysEvents", "mostPopular", "planAhead"];
+  const categorySectionIds = ["bars", "restaurants", "music", "sports", "art", "tech"];
+
+  curatedSectionIds.forEach((sectionId) => {
+    const selectedEvents = events.filter((event) =>
+      Array.isArray(event.sections) && event.sections.includes(sectionId)
+    );
+    renderSectionEvents(sectionId, selectedEvents);
+  });
+
+  categorySectionIds.forEach((sectionId) => {
+    const selectedEvents = events.filter(
+      (event) => event.category.toLowerCase() === sectionId
+    );
+    renderSectionEvents(sectionId, selectedEvents);
   });
 }
+
 function createSlider(container, track, dotsContainer, totalCards) {
   let currentSlide = 0;
   let touchStartX = 0;
-  let touchEndX = 0;
+
   const prevBtn = document.createElement("button");
   prevBtn.classList.add("slider-arrow", "slider-prev", "mobile-only");
-  prevBtn.innerHTML = "&#10094";
-  prevBtn.setAttribute("aria-label", "Previous Slide");
+  prevBtn.innerHTML = "&#10094;";
+  prevBtn.setAttribute("aria-label", "Previous slide");
 
   const nextBtn = document.createElement("button");
   nextBtn.classList.add("slider-arrow", "slider-next", "mobile-only");
-  nextBtn.innerHTML = "&#10095";
-  nextBtn.setAttribute("aria-label", "slider-next");
-  container.appendChild(prevBtn);
-  container.appendChild(nextBtn);
+  nextBtn.innerHTML = "&#10095;";
+  nextBtn.setAttribute("aria-label", "Next slide");
+
+  container.append(prevBtn, nextBtn);
+
   function getVisibleCards() {
     if (window.innerWidth <= 767) return 1;
     if (window.innerWidth <= 1024) return 2;
     return 3;
   }
+
   function getTotalSlides() {
     return Math.ceil(totalCards / getVisibleCards());
   }
 
   function createDots() {
     dotsContainer.innerHTML = "";
-    const totalSlides = getTotalSlides();
-    for (let i = 0; i < totalSlides; i++) {
-      const dot = document.createElement("span");
+    for (let i = 0; i < getTotalSlides(); i++) {
+      const dot = document.createElement("button");
+      dot.type = "button";
       dot.classList.add("slider-dot");
-      if (i === currentSlide) {
-        dot.classList.add("active");
-      }
+      dot.setAttribute("aria-label", `Go to slide ${i + 1}`);
       dot.addEventListener("click", () => {
         currentSlide = i;
         updateSlider();
       });
-      dot.setAttribute("role", "button");
-      dot.setAttribute("tabindex", "0");
-      dot.setAttribute("aria-label", `Go to slide ${i + 1}`);
-      dot.addEventListener("keydown", (e) => {
-        if (e.key === "Enter" || e.key === "") {
-          e.preventDefault();
-          currentSlide = i;
-          updateSlider();
-        }
-      });
       dotsContainer.appendChild(dot);
     }
   }
+
   function updateSlider() {
     const totalSlides = getTotalSlides();
     if (totalSlides === 0) return;
+
     currentSlide = Math.max(0, Math.min(currentSlide, totalSlides - 1));
-    const slideWidth = container.clientWidth;
-    track.style.transform = `translateX(-${currentSlide * slideWidth}px)`;
-    const dots = dotsContainer.querySelectorAll(".slider-dot");
-    dots.forEach((dot, index) => {
+    track.style.transform = `translateX(-${currentSlide * container.clientWidth}px)`;
+
+    dotsContainer.querySelectorAll(".slider-dot").forEach((dot, index) => {
       dot.classList.toggle("active", index === currentSlide);
     });
+
     prevBtn.disabled = currentSlide === 0;
     nextBtn.disabled = currentSlide === totalSlides - 1;
-
     prevBtn.hidden = totalSlides <= 1;
     nextBtn.hidden = totalSlides <= 1;
   }
+
   prevBtn.addEventListener("click", () => {
-    if (currentSlide > 0) {
-      currentSlide--;
-      updateSlider();
-    }
+    currentSlide = Math.max(0, currentSlide - 1);
+    updateSlider();
   });
+
   nextBtn.addEventListener("click", () => {
-    if (currentSlide < getTotalSlides() - 1) {
-      currentSlide++;
-      updateSlider();
-    }
+    currentSlide = Math.min(getTotalSlides() - 1, currentSlide + 1);
+    updateSlider();
   });
-  // Mobile Swipe Functionality
-  container.addEventListener(
-    "touchstart",
-    (e) => {
-      touchStartX = e.changedTouches[0].screenX;
-    },
-    { passive: true }
-  );
-  container.addEventListener(
-    "touchend",
-    (e) => {
-      touchEndX = e.changedTouches[0].screenX;
-      const swipeDistance = touchStartX - touchEndX;
-      if (Math.abs(swipeDistance) < 50) return;
-      if (swipeDistance > 0) {
-        if (currentSlide < getTotalSlides() - 1) {
-          currentSlide++;
-        }
-      } else {
-        if (currentSlide > 0) {
-          currentSlide--;
-        }
-      }
-      updateSlider();
-    },
-    { passive: true }
-  );
+
+  container.addEventListener("touchstart", (event) => {
+    touchStartX = event.changedTouches[0].screenX;
+  }, { passive: true });
+
+  container.addEventListener("touchend", (event) => {
+    const touchEndX = event.changedTouches[0].screenX;
+    const distance = touchStartX - touchEndX;
+    if (Math.abs(distance) < 50) return;
+
+    if (distance > 0) {
+      currentSlide = Math.min(getTotalSlides() - 1, currentSlide + 1);
+    } else {
+      currentSlide = Math.max(0, currentSlide - 1);
+    }
+    updateSlider();
+  }, { passive: true });
 
   function handleResize() {
-    const totalSlides = getTotalSlides();
-    currentSlide = Math.min(currentSlide, Math.max(0, totalSlides - 1));
+    currentSlide = Math.min(currentSlide, Math.max(0, getTotalSlides() - 1));
     createDots();
     updateSlider();
   }
+
   createDots();
   updateSlider();
   window.addEventListener("resize", handleResize);
 }
 
+
+// Search
 function renderEvents(items) {
-  console.log("items recieved", items);
-  if (!searchResaults) return;
-  searchResaults.innerHTML = "";
+  if (!searchResults) return;
+  searchResults.innerHTML = "";
+
   if (items.length === 0) {
-    searchResaults.innerHTML = `<p class="no-resaults">No events found.</p>`;
+    searchResults.innerHTML = '<p class="no-resaults">No events found.</p>';
     return;
   }
+
   items.forEach((event) => {
-    searchResaults.innerHTML += `
-    <div class="search-resaults-item">
-    <h2 class="event-title">${event.title}</h2>
-    <div class="more-info sr-info">
-      <span class="event-description"><img src="img/message-text.svg" alt="desc">${event.description}</span>
-      <span class="event-location"><img src="img/location.svg" alt="location">${event.location}</span>
-      <span class="event-time"><img src="img/timer.svg" alt="time">${event.time}</span>
+    const result = document.createElement("div");
+    result.classList.add("search-resaults-item");
+    result.innerHTML = `
+      <h2 class="event-title">${event.title}</h2>
+      <div class="more-info sr-info">
+        <span class="event-description">
+          <img src="img/message-text.svg" alt="Description">
+          ${event.description}
+        </span>
+        <span class="event-location">
+          <img src="img/location.svg" alt="Location">
+          ${event.location}
+        </span>
+        <span class="event-time">
+          <img src="img/timer.svg" alt="Time">
+          ${event.time}
+        </span>
+        <span class="event-category">${event.category}</span>
       </div>
-      <button class="btn primary-btn"><span>Buy Ticket</span></button>
-      <button class="btn secondary-btn more-info-btn sri-btn"><span>More Info</span></button>
-      </div>
+      <button class="btn primary-btn" type="button"><span>Buy Ticket</span></button>
+      <button class="btn secondary-btn more-info-btn sri-btn" type="button">
+        <span>More Info</span>
+      </button>
     `;
+    searchResults.appendChild(result);
   });
-  initSrInfo();
 }
 
 function handleSearch() {
-  const query = searchInput.value.toLowerCase().trim();
-  if (query === "") {
-    searchResaults.innerHTML = "";
+  const query = searchInput?.value.toLowerCase().trim();
+  if (!query || !searchResults) {
+    if (searchResults) searchResults.innerHTML = "";
     return;
   }
-  const filterdEvents = events.filter((event) => {
-    return (
-      event.title.toLowerCase().includes(query) ||
-      event.description.toLowerCase().includes(query) ||
-      event.location.toLowerCase().includes(query) ||
-      event.category.toLowerCase().includes(query) ||
-      event.time.toLowerCase().includes(query)
-    );
-  });
-  console.log("Matching events", filterdEvents);
-  renderEvents(filterdEvents);
+
+  const filteredEvents = events.filter((event) =>
+    [event.title, event.description, event.location, event.category, event.time]
+      .some((value) => value.toLowerCase().includes(query))
+  );
+  renderEvents(filteredEvents);
 }
 
-function initSrInfo() {
-  const sriBtns = document.querySelectorAll(".sri-btn");
-  sriBtns.forEach((btn) => {
-    btn.addEventListener("click", () => {
-      const searchItem = btn.closest(".search-resaults-item");
-      const srInfo = searchItem.querySelector(".sr-info");
-      if (!srInfo) return;
-      const isActive = srInfo.classList.toggle("js-sr-info");
-      btn.querySelector("span").textContent = isActive
-        ? "Less Info"
-        : "More Info";
-    });
-  });
-}
-if (searchBtn) {
-  searchBtn.addEventListener("click", (e) => {
-    e.preventDefault();
+searchBtn?.addEventListener("click", (event) => {
+  event.preventDefault();
+  handleSearch();
+});
+
+searchInput?.addEventListener("keydown", (event) => {
+  if (event.key === "Enter") {
+    event.preventDefault();
     handleSearch();
-  });
-}
+  }
+});
 
-if (searchInput) {
-  searchInput.addEventListener("keydown", (e) => {
-    if (e.key === "Enter") {
-      e.preventDefault();
-      handleSearch();
-    }
-  });
-  searchInput.addEventListener("input", function () {
-if(this.value.trim() === "") {
-  searchResaults.innerHTML = "";
-}
+searchInput?.addEventListener("input", () => {
+  if (!searchInput.value.trim() && searchResults) searchResults.innerHTML = "";
+});
 
-  })
-}
-// Closing search
+// Event delegation means More Info works for every search result, including results added later.
+searchResults?.addEventListener("click", (event) => {
+  const moreInfoBtn = event.target.closest(".sri-btn");
+  if (!moreInfoBtn) return;
+
+  const info = moreInfoBtn.closest(".search-resaults-item")?.querySelector(".sr-info");
+  if (!info) return;
+
+  const isOpen = info.classList.toggle("js-sr-info");
+  moreInfoBtn.querySelector("span").textContent = isOpen ? "Less Info" : "More Info";
+});
+
 function closeSearch() {
-  if(searchResaults) {
-    searchResaults.innerHTML = "";
-  }
+  if (searchResults) searchResults.innerHTML = "";
 }
-document.addEventListener('click', function (event) {
-if(!searchResaults) return;
-const clickedBuyTicket = event.target.closest(".search-resaults .primary-btn");
-const clickedInsideSearch = searchResaults.contains(event.target);
-if(event.target.closest(".more-info-btn") || event.target.closest(".search-btn")) {
-return;
-}
-if(clickedBuyTicket || !clickedInsideSearch) {
-closeSearch();
-}
- })
-document.addEventListener("DOMContentLoaded", loadEvents);
 
-// Light & Dark Mode
-const themeBtn = document.querySelector(".theme-btn");
-themeBtn.addEventListener("click", () => {
-  body.classList.toggle("light-mode");
-  changeLogo();
+document.addEventListener("click", (event) => {
+  if (!searchResults) return;
+  if (event.target.closest(".more-info-btn, .search-btn")) return;
+
+  const clickedInsideSearch = searchResults.contains(event.target);
+  if (!clickedInsideSearch) closeSearch();
 });
 
-// Year Changes Automatically
-const year = document.getElementById('year');
-if (year){
-  year.textContent = new Date().getFullYear();
-}
 
-//Footer Dropdowns
-const footerDropdowns = document.querySelectorAll(".footer-top-item");
+// Footer dropdowns
 
-footerDropdowns.forEach((item) => {
-  const arrowDropdown = item.querySelector(".arrow-dropdown");
-  const footerLinks = item.querySelector(".footer-links");
-if(!arrowDropdown || !footerLinks) return;
-  arrowDropdown.addEventListener("click", () => {
-    arrowDropdown.classList.toggle("js-arrow-dropdown");
-    footerLinks.classList.toggle("js-footer-links");
-  })
-})
+document.querySelectorAll(".footer-top-item").forEach((item) => {
+  const heading = item.querySelector(".arrow-dropdown");
+  const links = item.querySelector(".footer-links");
+  if (!heading || !links) return;
 
- // Newsletter Functionality
- const newsletterForm = document.querySelector("#newsletterForm");
- const newsletterInput = document.querySelector("#newsletter");
- const newsletterMessage = document.querySelector("#newsletterMessage");
- 
- const scriptURL = "https://script.google.com/macros/s/AKfycbwO6Cde7PPvIKbyLWxT6ueb2MUlT3sGkuRX3FqsuP263TX1eehpQAQKwaEC_3BT_100Mg/exec";
- 
- newsletterForm.addEventListener("submit", async (e) => {
-   e.preventDefault();
- 
-   const email = newsletterInput.value.trim();
- 
-   if (!email) {
-     newsletterMessage.textContent = "Email is required.";
-     return;
-   }
- 
-   const formData = new URLSearchParams();
-   formData.append("email", email);
- 
-   try {
-     newsletterMessage.textContent = "Submitting...";
- 
-     await fetch(scriptURL, {
-       method: "POST",
-       body: formData,
-       mode: "no-cors"
-     });
- 
-     newsletterMessage.textContent =
-       "Thank you for subscribing!";
- 
-     newsletterForm.reset();
- 
-   } catch (error) {
-     console.error("Newsletter error:", error);
- 
-     newsletterMessage.textContent =
-       "Something went wrong. Please try again.";
-   }
- });
+  heading.addEventListener("click", () => {
+    heading.classList.toggle("js-arrow-dropdown");
+    links.classList.toggle("js-footer-links");
+  });
+});
 
- //Burger menu 
- burgerBtn.addEventListener("click", () => {
-  navBar.classList.add("js-navBar");
-  body.classList.add("js-fixed");
-  if (navBar.classList.contains("js-navBar")) {
-    navItem.forEach((item, index) => {
-      item.classList.remove("js-show");
-      setTimeout(() => {
-        item.classList.add("js-show");
-      }, index * 150);
+
+// Newsletter
+
+const newsletterForm = document.querySelector("#newsletterForm");
+const newsletterInput = document.querySelector("#newsletter");
+const newsletterMessage = document.querySelector("#newsletterMessage");
+
+const scriptURL = "https://script.google.com/macros/s/AKfycbwO6Cde7PPvIKbyLWxT6ueb2MUlT3sGkuRX3FqsuP263TX1eehpQAQKwaEC_3BT_100Mg/exec";
+
+newsletterForm?.addEventListener("submit", async (event) => {
+  event.preventDefault();
+  const email = newsletterInput?.value.trim();
+
+  if (!email) {
+    if (newsletterMessage) newsletterMessage.textContent = "Email is required.";
+    return;
+  }
+
+  const formData = new URLSearchParams();
+  formData.append("email", email);
+
+  try {
+    if (newsletterMessage) newsletterMessage.textContent = "Submitting...";
+    await fetch(scriptURL, {
+      method: "POST",
+      body: formData,
+      mode: "no-cors"
     });
-  } else {
-    navItem.forEach((item) => {
-      item.classList.remove("js-show");
-    });
-  }
-});
-// burgerClose.addEventListener("click", () => {
-//   navBar.classList.remove("js-navBar");
-//   body.classList.remove("js-fixed");
-// });
 
-function closeBurger() {
-  navBar.classList.remove("js-navBar");
-  body.classList.remove("js-fixed");
-  navItem.forEach(item => item.classList.remove("js-show"));
-  categories.classList.remove("js-categories");
-categoriesBtn.classList.remove("js-categoriesBtn");
-}
-
-document.addEventListener("click", (e) => {
-  if (!navBar.contains(e.target) && !burgerBtn.contains(e.target)) {
-    closeBurger();
-  }
-})
-navItem.forEach(item => {
-  if(item !== categoriesBtn && !categoriesBtn.contains(item)) {
-    item.addEventListener("click", closeBurger);
+    if (newsletterMessage) newsletterMessage.textContent = "Thank you for subscribing!";
+    newsletterForm.reset();
+  } catch (error) {
+    console.error("Newsletter error:", error);
+    if (newsletterMessage) {
+      newsletterMessage.textContent = "Something went wrong. Please try again.";
+    }
   }
 });
 
-categoriesItem.forEach(item => {
-  item.addEventListener("click", closeBurger);
-});
+// Current year - footer
+const yearElement = document.querySelector(".year");
+if (yearElement) yearElement.textContent = new Date().getFullYear();
 
-burgerClose.addEventListener("click", closeBurger)
+// Load event data after the page is ready
+loadEvents();

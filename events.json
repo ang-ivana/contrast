@@ -3,960 +3,2406 @@
     "id": 1,
     "category": "Music",
     "title": "Aleksandra Janeva",
-    "description": "Concert style - all songs macedonian.",
+    "description": "Concert featuring Macedonian songs.",
     "location": "Heraklea",
-    "time": "10.10.2026 | 20:00h"
+    "time": "19.12.2026 | 19:00h",
+    "sections": [
+      "music",
+      "mostPopular",
+      "planAhead",
+      "todaysEvents"
+    ]
   },
   {
     "id": 2,
     "category": "Music",
     "title": "Vlatko Stefanovski Trio",
-    "description": "Acoustic ethno-jazz guitar performance under the stars.",
-    "location": "Heraklea",
-    "time": "12.10.2026 | 21:00h"
+    "description": "Acoustic ethno-jazz guitar performance.",
+    "location": "Officers' House Bitola",
+    "time": "19.12.2026 | 20:00h",
+    "sections": [
+      "music",
+      "todaysEvents"
+    ]
   },
   {
     "id": 3,
     "category": "Music",
     "title": "Karolina Gocheva Live",
-    "description": "Pop & pop-folk hit collection concert.",
-    "location": "Officers' House Bitola",
-    "time": "15.10.2026 | 20:30h"
+    "description": "A live collection of pop and pop-folk hits.",
+    "location": "Center for Culture Bitola",
+    "time": "19.12.2026 | 21:00h",
+    "sections": [
+      "music",
+      "mostPopular",
+      "todaysEvents"
+    ]
   },
   {
     "id": 4,
     "category": "Music",
     "title": "Folklore Night: Tanec Ensemble",
-    "description": "Traditional Macedonian folk dance and music assembly.",
-    "location": "Center for Culture Bitola",
-    "time": "18.10.2026 | 19:00h"
+    "description": "Traditional Macedonian folk dance and music.",
+    "location": "Magnolia Square",
+    "time": "19.12.2026 | 18:00h",
+    "sections": [
+      "music",
+      "planAhead",
+      "todaysEvents"
+    ]
   },
   {
     "id": 5,
     "category": "Music",
     "title": "Lozano Live Tour",
-    "description": "Acoustic acoustic pop session featuring top radio chart-toppers.",
-    "location": "Magnolia Square",
-    "time": "20.10.2026 | 21:00h"
+    "description": "An acoustic pop session featuring radio favourites.",
+    "location": "Manaki Cinema",
+    "time": "19.12.2026 | 19:00h",
+    "sections": [
+      "music",
+      "todaysEvents"
+    ]
   },
   {
     "id": 6,
     "category": "Music",
-    "title": "Slatkaristika Hip-Hop Night",
-    "description": "Hip-hop and urban beat live concert.",
-    "location": "Gradski Park Bitola",
-    "time": "22.10.2026 | 22:00h"
+    "title": "D.N.K. Live",
+    "description": "A high-energy Macedonian pop and R&B performance.",
+    "location": "NI Institute and Museum Bitola",
+    "time": "19.12.2026 | 20:00h",
+    "sections": [
+      "music",
+      "mostPopular",
+      "todaysEvents"
+    ]
   },
   {
     "id": 7,
     "category": "Music",
-    "title": "2bona Open Air Party",
-    "description": "Trap and modern hip-hop music festival night.",
-    "location": "Pelister Ski Center Stage",
-    "time": "25.10.2026 | 21:30h"
+    "title": "Funk Shui",
+    "description": "An alternative sound blending electronic and indie influences.",
+    "location": "Heraklea",
+    "time": "19.12.2026 | 21:00h",
+    "sections": [
+      "music",
+      "planAhead",
+      "todaysEvents"
+    ]
   },
   {
     "id": 8,
     "category": "Music",
-    "title": "Simon Trpčeski Piano Recital",
-    "description": "Classical piano masterpieces from Chopin and Rachmaninoff.",
-    "location": "Officers' House Hall",
-    "time": "28.10.2026 | 19:30h"
+    "title": "The Ringtones",
+    "description": "A live rock night with classic covers.",
+    "location": "Officers' House Bitola",
+    "time": "19.12.2026 | 18:00h",
+    "sections": [
+      "music",
+      "planAhead",
+      "todaysEvents"
+    ]
   },
   {
     "id": 9,
     "category": "Music",
-    "title": "Elena Risteska Unplugged",
-    "description": "Intimate vocal acoustic performance.",
+    "title": "Jazz Under the Stars",
+    "description": "An evening of smooth jazz and improvisation.",
     "location": "Center for Culture Bitola",
-    "time": "01.11.2026 | 20:00h"
+    "time": "19.12.2026 | 19:00h",
+    "sections": [
+      "music",
+      "mostPopular",
+      "todaysEvents"
+    ]
   },
   {
     "id": 10,
     "category": "Music",
-    "title": "Džambo Aguševi Orchestra",
-    "description": "High-energy Balkan brass band explosive concert.",
-    "location": "Shirok Sokak Pedestrian Stage",
-    "time": "03.11.2026 | 21:00h"
+    "title": "Bitola Acoustic Sessions",
+    "description": "Local musicians perform intimate acoustic sets.",
+    "location": "Magnolia Square",
+    "time": "19.12.2026 | 20:00h",
+    "sections": [
+      "music",
+      "todaysEvents"
+    ]
   },
   {
     "id": 11,
     "category": "Music",
-    "title": "Tamara Todevska Special",
-    "description": "Soulful ballad night and Eurovision highlights.",
-    "location": "Heraklea Amphitheater",
-    "time": "05.11.2026 | 20:00h"
+    "title": "Aleksandra Janeva — Edition 2",
+    "description": "Concert featuring Macedonian songs.",
+    "location": "Manaki Cinema",
+    "time": "19.12.2026 | 21:00h",
+    "sections": [
+      "music",
+      "todaysEvents",
+      "mostPopular"
+    ]
   },
   {
     "id": 12,
     "category": "Music",
-    "title": "Galoski Electronic Set",
-    "description": "House and EDM night with regional DJ guest lineup.",
-    "location": "Summer Club Gold",
-    "time": "07.11.2026 | 23:00h"
+    "title": "Vlatko Stefanovski Trio — Edition 2",
+    "description": "Acoustic ethno-jazz guitar performance.",
+    "location": "NI Institute and Museum Bitola",
+    "time": "19.12.2026 | 18:00h",
+    "sections": [
+      "music",
+      "mostPopular",
+      "planAhead",
+      "todaysEvents"
+    ]
   },
   {
     "id": 13,
     "category": "Music",
-    "title": "Kičani Orkestar Gypsy Brass",
-    "description": "Authentic Roma fanfare brass music and dance night.",
-    "location": "Old Bazaar Square",
-    "time": "10.11.2026 | 20:30h"
+    "title": "Karolina Gocheva Live — Edition 2",
+    "description": "A live collection of pop and pop-folk hits.",
+    "location": "Heraklea",
+    "time": "27.01.2027 | 18:30h",
+    "sections": [
+      "music",
+      "planAhead"
+    ]
   },
   {
     "id": 14,
     "category": "Music",
-    "title": "Leb i Sol Revival Tour",
-    "description": "Classic Balkan fusion rock band playing classic hits.",
-    "location": "Heraklea",
-    "time": "12.11.2026 | 21:00h"
+    "title": "Folklore Night: Tanec Ensemble — Edition 2",
+    "description": "Traditional Macedonian folk dance and music.",
+    "location": "Officers' House Bitola",
+    "time": "30.01.2027 | 19:00h",
+    "sections": [
+      "music"
+    ]
   },
   {
     "id": 15,
     "category": "Music",
-    "title": "Pajak Modern Pop Showcase",
-    "description": "Modern urban pop and R&B summer jam.",
-    "location": "Magnolia Square",
-    "time": "15.11.2026 | 20:00h"
+    "title": "Lozano Live Tour — Edition 2",
+    "description": "An acoustic pop session featuring radio favourites.",
+    "location": "Center for Culture Bitola",
+    "time": "02.02.2027 | 20:30h",
+    "sections": [
+      "music",
+      "mostPopular"
+    ]
   },
   {
     "id": 16,
     "category": "Music",
-    "title": "Indie Rock Night: Funk Shui",
-    "description": "Alternative and indie rock sounds from Bitola locals.",
-    "location": "Club Jagoda",
-    "time": "18.11.2026 | 21:30h"
+    "title": "D.N.K. Live — Edition 2",
+    "description": "A high-energy Macedonian pop and R&B performance.",
+    "location": "Magnolia Square",
+    "time": "05.02.2027 | 21:00h",
+    "sections": [
+      "music",
+      "planAhead",
+      "mostPopular"
+    ]
   },
   {
     "id": 17,
     "category": "Music",
-    "title": "Toše Proeski Tribute Evening",
-    "description": "Commemorative orchestra concert honoring the pop icon.",
-    "location": "Center for Culture Bitola",
-    "time": "20.11.2026 | 19:30h"
+    "title": "Funk Shui — Edition 2",
+    "description": "An alternative sound blending electronic and indie influences.",
+    "location": "Manaki Cinema",
+    "time": "08.02.2027 | 22:30h",
+    "sections": [
+      "music"
+    ]
   },
   {
     "id": 18,
     "category": "Music",
-    "title": "Superhiks Ska Punk Fiesta",
-    "description": "High-octane brass ska-punk concert event.",
-    "location": "Youth Cultural Center Bitola",
-    "time": "22.11.2026 | 22:00h"
+    "title": "The Ringtones — Edition 2",
+    "description": "A live rock night with classic covers.",
+    "location": "NI Institute and Museum Bitola",
+    "time": "11.02.2027 | 17:00h",
+    "sections": [
+      "music",
+      "mostPopular"
+    ]
   },
   {
     "id": 19,
     "category": "Music",
-    "title": "Chamber Orchestra Bitola",
-    "description": "Classic Mozart and Beethoven evening.",
-    "location": "Officers' House Bitola",
-    "time": "25.11.2026 | 19:00h"
+    "title": "Jazz Under the Stars — Edition 2",
+    "description": "An evening of smooth jazz and improvisation.",
+    "location": "Heraklea",
+    "time": "14.02.2027 | 18:30h",
+    "sections": [
+      "music",
+      "planAhead"
+    ]
   },
   {
     "id": 20,
     "category": "Music",
-    "title": "Synthwave Night with Marga Sol",
-    "description": "Chillout, deep house, and ambient soundscapes.",
-    "location": "Lounge Bar Porta",
-    "time": "28.11.2026 | 22:00h"
+    "title": "Bitola Acoustic Sessions — Edition 2",
+    "description": "Local musicians perform intimate acoustic sets.",
+    "location": "Officers' House Bitola",
+    "time": "17.02.2027 | 19:00h",
+    "sections": [
+      "music",
+      "planAhead"
+    ]
   },
   {
     "id": 21,
-    "category": "Sports",
-    "title": "Pelister vs Vardar Derby",
-    "description": "First Football League rivalry showdown match.",
-    "location": "Tumbe Kafe Stadium",
-    "time": "11.10.2026 | 16:00h"
+    "category": "Music",
+    "title": "Aleksandra Janeva — Edition 3",
+    "description": "Concert featuring Macedonian songs.",
+    "location": "Center for Culture Bitola",
+    "time": "20.02.2027 | 20:30h",
+    "sections": [
+      "music",
+      "mostPopular"
+    ]
   },
   {
     "id": 22,
-    "category": "Sports",
-    "title": "Bitola City Run 10k",
-    "description": "Annual autumn marathon & 10 km street race.",
-    "location": "Shirok Sokak Start Line",
-    "time": "13.10.2026 | 09:00h"
+    "category": "Music",
+    "title": "Vlatko Stefanovski Trio — Edition 3",
+    "description": "Acoustic ethno-jazz guitar performance.",
+    "location": "Magnolia Square",
+    "time": "23.02.2027 | 21:00h",
+    "sections": [
+      "music",
+      "todaysEvents"
+    ]
   },
   {
     "id": 23,
-    "category": "Sports",
-    "title": "Pelister Handball Superleague Cup",
-    "description": "RK Eurofarm Pelister vs RK Vardar champions clash.",
-    "location": "Boro Čurlevski Sports Hall",
-    "time": "16.10.2026 | 18:30h"
+    "category": "Music",
+    "title": "Karolina Gocheva Live — Edition 3",
+    "description": "A live collection of pop and pop-folk hits.",
+    "location": "Manaki Cinema",
+    "time": "26.02.2027 | 22:30h",
+    "sections": [
+      "music"
+    ]
   },
   {
     "id": 24,
-    "category": "Sports",
-    "title": "Baba Mountain Trail Marathon",
-    "description": "Extensive 30km trail run through Pelister National Park.",
-    "location": "Pelister National Park",
-    "time": "19.10.2026 | 08:00h"
+    "category": "Music",
+    "title": "Folklore Night: Tanec Ensemble — Edition 3",
+    "description": "Traditional Macedonian folk dance and music.",
+    "location": "NI Institute and Museum Bitola",
+    "time": "01.03.2027 | 17:00h",
+    "sections": [
+      "music",
+      "mostPopular",
+      "planAhead"
+    ]
   },
   {
     "id": 25,
-    "category": "Sports",
-    "title": "3x3 Streetball Championship",
-    "description": "FIBA regional 3-on-3 basketball tournament.",
-    "location": "Magnolia Square Outdoor Court",
-    "time": "21.10.2026 | 17:00h"
+    "category": "Music",
+    "title": "Lozano Live Tour — Edition 3",
+    "description": "An acoustic pop session featuring radio favourites.",
+    "location": "Heraklea",
+    "time": "04.03.2027 | 18:30h",
+    "sections": [
+      "music",
+      "planAhead"
+    ]
   },
   {
     "id": 26,
-    "category": "Sports",
-    "title": "Macedonia Open Table Tennis",
-    "description": "Regional singles and doubles tournament.",
-    "location": "Boro Čurlevski Sports Hall",
-    "time": "24.10.2026 | 10:00h"
+    "category": "Music",
+    "title": "D.N.K. Live — Edition 3",
+    "description": "A high-energy Macedonian pop and R&B performance.",
+    "location": "Officers' House Bitola",
+    "time": "07.03.2027 | 19:00h",
+    "sections": [
+      "music",
+      "mostPopular"
+    ]
   },
   {
     "id": 27,
-    "category": "Sports",
-    "title": "Pelister MTB Challenge",
-    "description": "Cross-country mountain bike race through pine forests.",
-    "location": "Magarevo Village Base",
-    "time": "27.10.2026 | 09:30h"
+    "category": "Music",
+    "title": "Funk Shui — Edition 3",
+    "description": "An alternative sound blending electronic and indie influences.",
+    "location": "Center for Culture Bitola",
+    "time": "10.03.2027 | 20:30h",
+    "sections": [
+      "music",
+      "mostPopular"
+    ]
   },
   {
     "id": 28,
-    "category": "Sports",
-    "title": "Bitola Open Tennis Cup",
-    "description": "Clay court championship match finals.",
-    "location": "TK Bitola Courts",
-    "time": "30.10.2026 | 14:00h"
+    "category": "Music",
+    "title": "The Ringtones — Edition 3",
+    "description": "A live rock night with classic covers.",
+    "location": "Magnolia Square",
+    "time": "13.03.2027 | 21:00h",
+    "sections": [
+      "music",
+      "planAhead"
+    ]
   },
   {
     "id": 29,
-    "category": "Sports",
-    "title": "Regional Karate Open",
-    "description": "Kumite and Kata championship tournament.",
-    "location": "Partizan Sports Hall",
-    "time": "02.11.2026 | 11:00h"
+    "category": "Music",
+    "title": "Jazz Under the Stars — Edition 3",
+    "description": "An evening of smooth jazz and improvisation.",
+    "location": "Manaki Cinema",
+    "time": "16.03.2027 | 22:30h",
+    "sections": [
+      "music"
+    ]
   },
   {
     "id": 30,
-    "category": "Sports",
-    "title": "North Macedonia Volleyball League",
-    "description": "Pelister Volley vs Rabotnički Skopje.",
-    "location": "Boro Čurlevski Sports Hall",
-    "time": "04.11.2026 | 19:00h"
+    "category": "Music",
+    "title": "Bitola Acoustic Sessions — Edition 3",
+    "description": "Local musicians perform intimate acoustic sets.",
+    "location": "NI Institute and Museum Bitola",
+    "time": "21.12.2026 | 17:00h",
+    "sections": [
+      "music",
+      "mostPopular"
+    ]
   },
   {
     "id": 31,
-    "category": "Sports",
-    "title": "Night Alpine Ski Challenge",
-    "description": "Slalom skiing competition under floodlights.",
-    "location": "Pelister Ski Center",
-    "time": "08.11.2026 | 18:00h"
+    "category": "Music",
+    "title": "Aleksandra Janeva — Edition 4",
+    "description": "Concert featuring Macedonian songs.",
+    "location": "Heraklea",
+    "time": "24.12.2026 | 18:30h",
+    "sections": [
+      "music",
+      "mostPopular",
+      "planAhead"
+    ]
   },
   {
     "id": 32,
-    "category": "Sports",
-    "title": "Bitola Chess Grand Prix",
-    "description": "Blitz and Classical chess open tournament.",
-    "location": "City Library Reading Hall",
-    "time": "11.11.2026 | 10:00h"
+    "category": "Music",
+    "title": "Vlatko Stefanovski Trio — Edition 4",
+    "description": "Acoustic ethno-jazz guitar performance.",
+    "location": "Officers' House Bitola",
+    "time": "27.12.2026 | 19:00h",
+    "sections": [
+      "music",
+      "planAhead"
+    ]
   },
   {
     "id": 33,
-    "category": "Sports",
-    "title": "Youth Football Academy Cup",
-    "description": "U-18 regional football tournament finals.",
-    "location": "Pavel Shatev Field",
-    "time": "14.11.2026 | 12:00h"
+    "category": "Music",
+    "title": "Karolina Gocheva Live — Edition 4",
+    "description": "A live collection of pop and pop-folk hits.",
+    "location": "Center for Culture Bitola",
+    "time": "30.12.2026 | 20:30h",
+    "sections": [
+      "music",
+      "mostPopular",
+      "todaysEvents"
+    ]
   },
   {
     "id": 34,
-    "category": "Sports",
-    "title": "Crossfit Pelister Games",
-    "description": "Fitness multi-discipline endurance contest.",
-    "location": "Gradski Park Arena",
-    "time": "16.11.2026 | 09:00h"
+    "category": "Music",
+    "title": "Folklore Night: Tanec Ensemble — Edition 4",
+    "description": "Traditional Macedonian folk dance and music.",
+    "location": "Magnolia Square",
+    "time": "02.01.2027 | 21:00h",
+    "sections": [
+      "music"
+    ]
   },
   {
     "id": 35,
     "category": "Sports",
-    "title": "National Judo Championship",
-    "description": "Men and women weight class finals.",
-    "location": "Boro Čurlevski Sports Hall",
-    "time": "19.11.2026 | 10:30h"
+    "title": "Bitola 3x3 Basketball Cup",
+    "description": "A fast-paced outdoor basketball tournament.",
+    "location": "Sports Hall Boro Churlevski",
+    "time": "05.01.2027 | 22:30h",
+    "sections": [
+      "sports"
+    ]
   },
   {
     "id": 36,
     "category": "Sports",
-    "title": "Pelister Downhill Freeride",
-    "description": "Extreme downhill mountain biking down Mt. Baba.",
-    "location": "Golemo Ezero Trail Head",
-    "time": "21.11.2026 | 10:00h"
+    "title": "Pelister Running Day",
+    "description": "A community road race for different age groups.",
+    "location": "Tumbe Kafe Stadium",
+    "time": "08.01.2027 | 17:00h",
+    "sections": [
+      "sports",
+      "mostPopular",
+      "planAhead"
+    ]
   },
   {
     "id": 37,
     "category": "Sports",
-    "title": "Bitola Bowling League Final",
-    "description": "Individual and team bowling championship night.",
-    "location": "Striker Alley Bitola",
-    "time": "24.11.2026 | 20:00h"
+    "title": "Youth Football Friendly",
+    "description": "A friendly football match featuring local youth teams.",
+    "location": "City Park Bitola",
+    "time": "11.01.2027 | 18:30h",
+    "sections": [
+      "sports",
+      "planAhead"
+    ]
   },
   {
     "id": 38,
     "category": "Sports",
-    "title": "Pelister Rock Climbing Meet",
-    "description": "Bouldering and top-rope climbing festival.",
-    "location": "Molika Rock Walls",
-    "time": "26.11.2026 | 09:00h"
+    "title": "Street Workout Challenge",
+    "description": "An open calisthenics and street fitness competition.",
+    "location": "Magnolia Square",
+    "time": "14.01.2027 | 19:00h",
+    "sections": [
+      "sports"
+    ]
   },
   {
     "id": 39,
     "category": "Sports",
-    "title": "Pelister Basketball League Night",
-    "description": "KK Pelister vs KK MZT Skopje.",
-    "location": "Boro Čurlevski Sports Hall",
-    "time": "29.11.2026 | 18:00h"
+    "title": "Table Tennis Open",
+    "description": "A friendly tournament for beginner and advanced players.",
+    "location": "Pelister Sports Centre",
+    "time": "17.01.2027 | 20:30h",
+    "sections": [
+      "sports",
+      "mostPopular"
+    ]
   },
   {
     "id": 40,
     "category": "Sports",
-    "title": "Pelister Snowshoeing Expedition",
-    "description": "Guided winter alpine trail trekking event.",
-    "location": "Pelister National Park Center",
-    "time": "02.12.2026 | 08:30h"
+    "title": "Cycling Around Bitola",
+    "description": "A guided group ride through scenic local routes.",
+    "location": "Sports Hall Boro Churlevski",
+    "time": "20.01.2027 | 21:00h",
+    "sections": [
+      "sports",
+      "planAhead"
+    ]
   },
   {
     "id": 41,
-    "category": "Art",
-    "title": "Manaki Brothers Film Retrospective",
-    "description": "Exhibition of early 20th-century cinematography artifacts.",
-    "location": "Manaki Cinema",
-    "time": "10.10.2026 | 18:00h"
+    "category": "Sports",
+    "title": "Volleyball Weekend",
+    "description": "A community volleyball tournament.",
+    "location": "Tumbe Kafe Stadium",
+    "time": "23.01.2027 | 22:30h",
+    "sections": [
+      "sports",
+      "mostPopular"
+    ]
   },
   {
     "id": 42,
-    "category": "Art",
-    "title": "Heraclea Mosaic Art Expo",
-    "description": "Exhibition detailing ancient Roman and Byzantine mosaics.",
-    "location": "NI Institute & Museum Bitola",
-    "time": "14.10.2026 | 11:00h"
+    "category": "Sports",
+    "title": "Chess in the Park",
+    "description": "A relaxed outdoor rapid chess competition.",
+    "location": "City Park Bitola",
+    "time": "26.01.2027 | 17:00h",
+    "sections": [
+      "sports",
+      "mostPopular"
+    ]
   },
   {
     "id": 43,
-    "category": "Art",
-    "title": "Modern Fine Art Collection",
-    "description": "Contemporary Macedonian oil canvas paintings showcase.",
-    "location": "Yeni Mosque Art Gallery",
-    "time": "17.10.2026 | 19:00h"
+    "category": "Sports",
+    "title": "Mini Football Cup",
+    "description": "A five-a-side football competition.",
+    "location": "Magnolia Square",
+    "time": "29.01.2027 | 18:30h",
+    "sections": [
+      "sports",
+      "planAhead"
+    ]
   },
   {
     "id": 44,
-    "category": "Art",
-    "title": "Bitola Photo Salon 2026",
-    "description": "International photography competition display.",
-    "location": "Officers' House Gallery",
-    "time": "20.10.2026 | 18:30h"
+    "category": "Sports",
+    "title": "Family Sports Day",
+    "description": "A day of accessible games and activities for all ages.",
+    "location": "Pelister Sports Centre",
+    "time": "01.02.2027 | 19:00h",
+    "sections": [
+      "sports",
+      "planAhead",
+      "todaysEvents"
+    ]
   },
   {
     "id": 45,
-    "category": "Art",
-    "title": "Sculptures of Mt. Baba",
-    "description": "Outdoor bronze and marble modern sculpture display.",
-    "location": "Gradski Park Sculptures Path",
-    "time": "23.10.2026 | 16:00h"
+    "category": "Sports",
+    "title": "Bitola 3x3 Basketball Cup — Edition 2",
+    "description": "A fast-paced outdoor basketball tournament.",
+    "location": "Sports Hall Boro Churlevski",
+    "time": "04.02.2027 | 20:30h",
+    "sections": [
+      "sports",
+      "mostPopular"
+    ]
   },
   {
     "id": 46,
-    "category": "Art",
-    "title": "Traditional Woodcarving Expo",
-    "description": "Macedonian heritage iconostasis and wooden art crafting.",
-    "location": "Bezisten Covered Market",
-    "time": "26.10.2026 | 12:00h"
+    "category": "Sports",
+    "title": "Pelister Running Day — Edition 2",
+    "description": "A community road race for different age groups.",
+    "location": "Tumbe Kafe Stadium",
+    "time": "07.02.2027 | 21:00h",
+    "sections": [
+      "sports",
+      "mostPopular"
+    ]
   },
   {
     "id": 47,
-    "category": "Art",
-    "title": "Bitola Street Graffiti Fair",
-    "description": "Live street art painting and mural contest.",
-    "location": "Old Bazaar Alleyways",
-    "time": "29.10.2026 | 15:00h"
+    "category": "Sports",
+    "title": "Youth Football Friendly — Edition 2",
+    "description": "A friendly football match featuring local youth teams.",
+    "location": "City Park Bitola",
+    "time": "10.02.2027 | 22:30h",
+    "sections": [
+      "sports"
+    ]
   },
   {
     "id": 48,
-    "category": "Art",
-    "title": "Ottoman Calligraphy Showcase",
-    "description": "Historic manuscripts and classical manuscript designs.",
-    "location": "Ishak Chelebi Mosque Courtyard",
-    "time": "01.11.2026 | 14:00h"
+    "category": "Sports",
+    "title": "Street Workout Challenge — Edition 2",
+    "description": "An open calisthenics and street fitness competition.",
+    "location": "Magnolia Square",
+    "time": "13.02.2027 | 17:00h",
+    "sections": [
+      "sports",
+      "mostPopular",
+      "planAhead"
+    ]
   },
   {
     "id": 49,
-    "category": "Art",
-    "title": "Bitola International Theater Fest",
-    "description": "Experimental modern dramatic theater stage works.",
-    "location": "Bitola National Theatre",
-    "time": "04.11.2026 | 20:00h"
+    "category": "Sports",
+    "title": "Table Tennis Open — Edition 2",
+    "description": "A friendly tournament for beginner and advanced players.",
+    "location": "Pelister Sports Centre",
+    "time": "16.02.2027 | 18:30h",
+    "sections": [
+      "sports",
+      "planAhead"
+    ]
   },
   {
     "id": 50,
-    "category": "Art",
-    "title": "Ceramic and Pottery Expo",
-    "description": "Handmade clay vessels, tiles, and studio ceramics.",
-    "location": "Magaza Art Space",
-    "time": "06.11.2026 | 17:00h"
+    "category": "Sports",
+    "title": "Cycling Around Bitola — Edition 2",
+    "description": "A guided group ride through scenic local routes.",
+    "location": "Sports Hall Boro Churlevski",
+    "time": "19.02.2027 | 19:00h",
+    "sections": [
+      "sports"
+    ]
   },
   {
     "id": 51,
-    "category": "Art",
-    "title": "Consular Architecture Walk",
-    "description": "Architectural sketch and photo exhibition of old consulates.",
-    "location": "Shirok Sokak Center",
-    "time": "09.11.2026 | 11:00h"
+    "category": "Sports",
+    "title": "Volleyball Weekend — Edition 2",
+    "description": "A community volleyball tournament.",
+    "location": "Tumbe Kafe Stadium",
+    "time": "22.02.2027 | 20:30h",
+    "sections": [
+      "sports",
+      "mostPopular"
+    ]
   },
   {
     "id": 52,
-    "category": "Art",
-    "title": "Avant-Garde Installation",
-    "description": "Interactive light and sound immersive art room.",
-    "location": "Youth Cultural Center Bitola",
-    "time": "12.11.2026 | 19:30h"
+    "category": "Sports",
+    "title": "Chess in the Park — Edition 2",
+    "description": "A relaxed outdoor rapid chess competition.",
+    "location": "City Park Bitola",
+    "time": "25.02.2027 | 21:00h",
+    "sections": [
+      "sports",
+      "planAhead"
+    ]
   },
   {
     "id": 53,
-    "category": "Art",
-    "title": "Watercolor Autumn Scenery",
-    "description": "Landscape watercolor paintings of Pelister National Park.",
-    "location": "Officers' House Bitola",
-    "time": "15.11.2026 | 18:00h"
+    "category": "Sports",
+    "title": "Mini Football Cup — Edition 2",
+    "description": "A five-a-side football competition.",
+    "location": "Magnolia Square",
+    "time": "28.02.2027 | 22:30h",
+    "sections": [
+      "sports"
+    ]
   },
   {
     "id": 54,
-    "category": "Art",
-    "title": "Contemporary Tapestry Exhibition",
-    "description": "Hand-woven wool tapestry gallery walk.",
-    "location": "Magaza Art Space",
-    "time": "17.11.2026 | 17:30h"
+    "category": "Sports",
+    "title": "Family Sports Day — Edition 2",
+    "description": "A day of accessible games and activities for all ages.",
+    "location": "Pelister Sports Centre",
+    "time": "03.03.2027 | 17:00h",
+    "sections": [
+      "sports",
+      "mostPopular"
+    ]
   },
   {
     "id": 55,
-    "category": "Art",
-    "title": "Abstract Digital Art Fair",
-    "description": "Digital graphics, 3D renders, and NFT visual collections.",
-    "location": "Innovate Hub Hall",
-    "time": "20.11.2026 | 19:00h"
+    "category": "Sports",
+    "title": "Bitola 3x3 Basketball Cup — Edition 3",
+    "description": "A fast-paced outdoor basketball tournament.",
+    "location": "Sports Hall Boro Churlevski",
+    "time": "06.03.2027 | 18:30h",
+    "sections": [
+      "sports",
+      "todaysEvents",
+      "planAhead"
+    ]
   },
   {
     "id": 56,
-    "category": "Art",
-    "title": "Children's Art & Sketch Workshop",
-    "description": "Interactive outdoor watercolor painting masterclass.",
-    "location": "Gradski Park Pavilion",
-    "time": "23.11.2026 | 11:00h"
+    "category": "Sports",
+    "title": "Pelister Running Day — Edition 3",
+    "description": "A community road race for different age groups.",
+    "location": "Tumbe Kafe Stadium",
+    "time": "09.03.2027 | 19:00h",
+    "sections": [
+      "sports",
+      "planAhead",
+      "mostPopular"
+    ]
   },
   {
     "id": 57,
-    "category": "Art",
-    "title": "Short Film Night: Balkan Voices",
-    "description": "Screening of indie short films by regional directors.",
-    "location": "Manaki Cinema",
-    "time": "25.11.2026 | 20:30h"
+    "category": "Sports",
+    "title": "Youth Football Friendly — Edition 3",
+    "description": "A friendly football match featuring local youth teams.",
+    "location": "City Park Bitola",
+    "time": "12.03.2027 | 20:30h",
+    "sections": [
+      "sports",
+      "mostPopular"
+    ]
   },
   {
     "id": 58,
-    "category": "Art",
-    "title": "Posters & Graphic Design Expo",
-    "description": "50 years of Macedonian concert poster designs.",
-    "location": "Center for Culture Bitola",
-    "time": "27.11.2026 | 18:00h"
+    "category": "Sports",
+    "title": "Street Workout Challenge — Edition 3",
+    "description": "An open calisthenics and street fitness competition.",
+    "location": "Magnolia Square",
+    "time": "15.03.2027 | 21:00h",
+    "sections": [
+      "sports"
+    ]
   },
   {
     "id": 59,
-    "category": "Art",
-    "title": "Monochrome Portrait Collection",
-    "description": "Black and white photographic portraiture series.",
-    "location": "NI Institute & Museum Bitola",
-    "time": "30.11.2026 | 17:00h"
+    "category": "Sports",
+    "title": "Table Tennis Open — Edition 3",
+    "description": "A friendly tournament for beginner and advanced players.",
+    "location": "Pelister Sports Centre",
+    "time": "20.12.2026 | 22:30h",
+    "sections": [
+      "sports"
+    ]
   },
   {
     "id": 60,
-    "category": "Art",
-    "title": "Winter Glass Blowing Exhibition",
-    "description": "Artistic blown glass sculptures and craftsmanship.",
-    "location": "Old Bazaar Artisan Studio",
-    "time": "03.12.2026 | 16:30h"
+    "category": "Sports",
+    "title": "Cycling Around Bitola — Edition 3",
+    "description": "A guided group ride through scenic local routes.",
+    "location": "Sports Hall Boro Churlevski",
+    "time": "23.12.2026 | 17:00h",
+    "sections": [
+      "sports",
+      "mostPopular",
+      "planAhead"
+    ]
   },
   {
     "id": 61,
-    "category": "Tech",
-    "title": "Bitola Tech Summit 2026",
-    "description": "Keynotes on AI, Cloud infrastructure, and Software Architecture.",
-    "location": "Hotel Epinal Conference Center",
-    "time": "12.10.2026 | 09:00h"
+    "category": "Sports",
+    "title": "Volleyball Weekend — Edition 3",
+    "description": "A community volleyball tournament.",
+    "location": "Tumbe Kafe Stadium",
+    "time": "26.12.2026 | 18:30h",
+    "sections": [
+      "sports",
+      "mostPopular",
+      "planAhead"
+    ]
   },
   {
     "id": 62,
-    "category": "Tech",
-    "title": "AI & Machine Learning Meetup",
-    "description": "Discussion on LLMs and computer vision implementations.",
-    "location": "Coworking Space Bitola",
-    "time": "15.10.2026 | 18:00h"
+    "category": "Sports",
+    "title": "Chess in the Park — Edition 3",
+    "description": "A relaxed outdoor rapid chess competition.",
+    "location": "City Park Bitola",
+    "time": "29.12.2026 | 19:00h",
+    "sections": [
+      "sports"
+    ]
   },
   {
     "id": 63,
-    "category": "Tech",
-    "title": "Balkan Hackathon 2026",
-    "description": "48-hour coding marathon for sustainable smart city solutions.",
-    "location": "Faculty of Information Technology",
-    "time": "17.10.2026 | 10:00h"
+    "category": "Sports",
+    "title": "Mini Football Cup — Edition 3",
+    "description": "A five-a-side football competition.",
+    "location": "Magnolia Square",
+    "time": "01.01.2027 | 20:30h",
+    "sections": [
+      "sports",
+      "mostPopular"
+    ]
   },
   {
     "id": 64,
-    "category": "Tech",
-    "title": "Web3 & Blockchain Forum",
-    "description": "DeFi applications and smart contract security panel.",
-    "location": "Innovate Hub Bitola",
-    "time": "20.10.2026 | 17:30h"
+    "category": "Sports",
+    "title": "Family Sports Day — Edition 3",
+    "description": "A day of accessible games and activities for all ages.",
+    "location": "Pelister Sports Centre",
+    "time": "04.01.2027 | 21:00h",
+    "sections": [
+      "sports",
+      "planAhead"
+    ]
   },
   {
     "id": 65,
-    "category": "Tech",
-    "title": "Cybersecurity Workshops",
-    "description": "Ethical hacking and network defense tutorials.",
-    "location": "Faculty of Technical Sciences",
-    "time": "23.10.2026 | 14:00h"
+    "category": "Sports",
+    "title": "Bitola 3x3 Basketball Cup — Edition 4",
+    "description": "A fast-paced outdoor basketball tournament.",
+    "location": "Sports Hall Boro Churlevski",
+    "time": "07.01.2027 | 22:30h",
+    "sections": [
+      "sports"
+    ]
   },
   {
     "id": 66,
-    "category": "Tech",
-    "title": "GameDev Bitola Expo",
-    "description": "Indie video game demos using Unreal Engine and Unity.",
-    "location": "Youth Cultural Center Bitola",
-    "time": "26.10.2026 | 11:00h"
+    "category": "Sports",
+    "title": "Pelister Running Day — Edition 4",
+    "description": "A community road race for different age groups.",
+    "location": "Tumbe Kafe Stadium",
+    "time": "10.01.2027 | 17:00h",
+    "sections": [
+      "sports",
+      "mostPopular",
+      "todaysEvents"
+    ]
   },
   {
     "id": 67,
-    "category": "Tech",
-    "title": "DevOps & Cloud Native Meetup",
-    "description": "Kubernetes orchestration and CI/CD pipelines.",
-    "location": "Coworking Space Bitola",
-    "time": "29.10.2026 | 18:30h"
+    "category": "Sports",
+    "title": "Youth Football Friendly — Edition 4",
+    "description": "A friendly football match featuring local youth teams.",
+    "location": "City Park Bitola",
+    "time": "13.01.2027 | 18:30h",
+    "sections": [
+      "sports",
+      "planAhead"
+    ]
   },
   {
     "id": 68,
-    "category": "Tech",
-    "title": "Startup Pitch Night",
-    "description": "Regional tech startups present to angel investors.",
-    "location": "Officers' House Conference Room",
-    "time": "01.11.2026 | 19:00h"
+    "category": "Sports",
+    "title": "Street Workout Challenge — Edition 4",
+    "description": "An open calisthenics and street fitness competition.",
+    "location": "Magnolia Square",
+    "time": "16.01.2027 | 19:00h",
+    "sections": [
+      "sports",
+      "planAhead"
+    ]
   },
   {
     "id": 69,
-    "category": "Tech",
-    "title": "Frontend Developers Gathering",
-    "description": "React, Vue, and modern CSS architecture talks.",
-    "location": "Innovate Hub Bitola",
-    "time": "04.11.2026 | 18:00h"
+    "category": "Art",
+    "title": "Contemporary Art Exhibition",
+    "description": "A curated exhibition of emerging Macedonian artists.",
+    "location": "NI Institute and Museum Bitola",
+    "time": "19.01.2027 | 20:30h",
+    "sections": [
+      "art",
+      "mostPopular"
+    ]
   },
   {
     "id": 70,
-    "category": "Tech",
-    "title": "IoT & Smart Home Conference",
-    "description": "Hardware microcontrollers and embedded systems showcase.",
-    "location": "Hotel Epinal Hall",
-    "time": "07.11.2026 | 10:00h"
+    "category": "Art",
+    "title": "Watercolour Workshop",
+    "description": "A hands-on workshop exploring colour and composition.",
+    "location": "Manaki Cinema",
+    "time": "22.01.2027 | 21:00h",
+    "sections": [
+      "art"
+    ]
   },
   {
     "id": 71,
-    "category": "Tech",
-    "title": "Mobile App Dev Con",
-    "description": "Flutter and Swift iOS development trends.",
-    "location": "Faculty of Information Technology",
-    "time": "10.11.2026 | 13:00h"
+    "category": "Art",
+    "title": "Photography: Streets of Bitola",
+    "description": "A photo exhibition capturing everyday city life.",
+    "location": "Center for Culture Bitola",
+    "time": "25.01.2027 | 22:30h",
+    "sections": [
+      "art",
+      "mostPopular"
+    ]
   },
   {
     "id": 72,
-    "category": "Tech",
-    "title": "Python & Data Science Workshop",
-    "description": "Pandas, NumPy, and predictive data analysis.",
-    "location": "Coworking Space Bitola",
-    "time": "13.11.2026 | 17:00h"
+    "category": "Art",
+    "title": "Open Studio Day",
+    "description": "Meet local artists and explore their creative process.",
+    "location": "Officers' House Bitola",
+    "time": "28.01.2027 | 17:00h",
+    "sections": [
+      "art",
+      "mostPopular",
+      "planAhead"
+    ]
   },
   {
     "id": 73,
-    "category": "Tech",
-    "title": "Robotics & Automation Fair",
-    "description": "Industrial robotics arms and autonomous drone demos.",
-    "location": "Faculty of Technical Sciences",
-    "time": "16.11.2026 | 11:00h"
+    "category": "Art",
+    "title": "Theatre Night: New Voices",
+    "description": "An evening of contemporary short theatre pieces.",
+    "location": "Magaza Gallery",
+    "time": "31.01.2027 | 18:30h",
+    "sections": [
+      "art",
+      "planAhead"
+    ]
   },
   {
     "id": 74,
-    "category": "Tech",
-    "title": "Open Source Code Camp",
-    "description": "Collaborative pull request sprint and mentorship.",
-    "location": "Innovate Hub Bitola",
-    "time": "18.11.2026 | 10:00h"
+    "category": "Art",
+    "title": "Mosaic Art Workshop",
+    "description": "Create a small mosaic artwork with guided instruction.",
+    "location": "NI Institute and Museum Bitola",
+    "time": "03.02.2027 | 19:00h",
+    "sections": [
+      "art"
+    ]
   },
   {
     "id": 75,
-    "category": "Tech",
-    "title": "UX/UI Design Masterclass",
-    "description": "User research, wireframing, and Figma prototyping.",
-    "location": "Youth Cultural Center Bitola",
-    "time": "21.11.2026 | 15:00h"
+    "category": "Art",
+    "title": "Illustration Market",
+    "description": "Discover prints, handmade art and independent illustrators.",
+    "location": "Manaki Cinema",
+    "time": "06.02.2027 | 20:30h",
+    "sections": [
+      "art",
+      "mostPopular"
+    ]
   },
   {
     "id": 76,
-    "category": "Tech",
-    "title": "E-Commerce Tech Forum",
-    "description": "Scaling shop platforms and payment gateway integrations.",
-    "location": "Hotel Epinal Hall",
-    "time": "24.11.2026 | 14:00h"
+    "category": "Art",
+    "title": "Sculpture in the City",
+    "description": "An exhibition of contemporary sculpture.",
+    "location": "Center for Culture Bitola",
+    "time": "09.02.2027 | 21:00h",
+    "sections": [
+      "art",
+      "planAhead",
+      "mostPopular"
+    ]
   },
   {
     "id": 77,
-    "category": "Tech",
-    "title": "AR/VR Spatial Computing Demo",
-    "description": "Hands-on experience with Apple Vision & Meta Quest apps.",
-    "location": "Innovate Hub Bitola",
-    "time": "27.11.2026 | 16:00h"
+    "category": "Art",
+    "title": "Film and Conversation",
+    "description": "A screening followed by a discussion with the audience.",
+    "location": "Officers' House Bitola",
+    "time": "12.02.2027 | 22:30h",
+    "sections": [
+      "art",
+      "todaysEvents"
+    ]
   },
   {
     "id": 78,
-    "category": "Tech",
-    "title": "Product Management Talks",
-    "description": "Agile methodologies, sprint planning, and user stories.",
-    "location": "Coworking Space Bitola",
-    "time": "30.11.2026 | 18:00h"
+    "category": "Art",
+    "title": "Traditional Craft Showcase",
+    "description": "A showcase of local crafts and handmade objects.",
+    "location": "Magaza Gallery",
+    "time": "15.02.2027 | 17:00h",
+    "sections": [
+      "art",
+      "mostPopular"
+    ]
   },
   {
     "id": 79,
-    "category": "Tech",
-    "title": "Database Architecture Summit",
-    "description": "PostgreSQL, MongoDB, and high-load database tuning.",
-    "location": "Faculty of Technical Sciences",
-    "time": "02.12.2026 | 12:00h"
+    "category": "Art",
+    "title": "Contemporary Art Exhibition — Edition 2",
+    "description": "A curated exhibition of emerging Macedonian artists.",
+    "location": "NI Institute and Museum Bitola",
+    "time": "18.02.2027 | 18:30h",
+    "sections": [
+      "art",
+      "planAhead"
+    ]
   },
   {
     "id": 80,
-    "category": "Tech",
-    "title": "Women in Tech Macedonia",
-    "description": "Panel discussion, career mentorship, and networking.",
-    "location": "Officers' House Hall",
-    "time": "05.12.2026 | 17:00h"
+    "category": "Art",
+    "title": "Watercolour Workshop — Edition 2",
+    "description": "A hands-on workshop exploring colour and composition.",
+    "location": "Manaki Cinema",
+    "time": "21.02.2027 | 19:00h",
+    "sections": [
+      "art",
+      "planAhead"
+    ]
   },
   {
     "id": 81,
-    "category": "Bars",
-    "title": "Craft Beer Fest at Bar Čaršija",
-    "description": "Tasting local microbrews and artisanal IPAs.",
-    "location": "Bar Čaršija (Old Bazaar)",
-    "time": "10.10.2026 | 21:00h"
+    "category": "Art",
+    "title": "Photography: Streets of Bitola — Edition 2",
+    "description": "A photo exhibition capturing everyday city life.",
+    "location": "Center for Culture Bitola",
+    "time": "24.02.2027 | 20:30h",
+    "sections": [
+      "art",
+      "mostPopular"
+    ]
   },
   {
     "id": 82,
-    "category": "Bars",
-    "title": "Jazz & Cocktails at Shirok Sokak",
-    "description": "Live sax acoustics and signature mixology cocktails.",
-    "location": "Lounge Bar Porta",
-    "time": "13.10.2026 | 21:30h"
+    "category": "Art",
+    "title": "Open Studio Day — Edition 2",
+    "description": "Meet local artists and explore their creative process.",
+    "location": "Officers' House Bitola",
+    "time": "27.02.2027 | 21:00h",
+    "sections": [
+      "art"
+    ]
   },
   {
     "id": 83,
-    "category": "Bars",
-    "title": "Retro 80s Rock Party",
-    "description": "Classic vinyl rock beats and draft beer specials.",
-    "location": "Rock Bar Bourbon",
-    "time": "16.10.2026 | 22:00h"
+    "category": "Art",
+    "title": "Theatre Night: New Voices — Edition 2",
+    "description": "An evening of contemporary short theatre pieces.",
+    "location": "Magaza Gallery",
+    "time": "02.03.2027 | 22:30h",
+    "sections": [
+      "art"
+    ]
   },
   {
     "id": 84,
-    "category": "Bars",
-    "title": "Rakija Tasting Night",
-    "description": "Sampling aged plum, grape, and herb Macedonian rakija.",
-    "location": "Old Bazaar Hammam Bar",
-    "time": "19.10.2026 | 20:00h"
+    "category": "Art",
+    "title": "Mosaic Art Workshop — Edition 2",
+    "description": "Create a small mosaic artwork with guided instruction.",
+    "location": "NI Institute and Museum Bitola",
+    "time": "05.03.2027 | 17:00h",
+    "sections": [
+      "art",
+      "mostPopular",
+      "planAhead"
+    ]
   },
   {
     "id": 85,
-    "category": "Bars",
-    "title": "Acoustic Guitar Sessions",
-    "description": "Chill pop covers with local acoustic duo.",
-    "location": "Cafe & Bar Intermezzo",
-    "time": "22.10.2026 | 21:00h"
+    "category": "Art",
+    "title": "Illustration Market — Edition 2",
+    "description": "Discover prints, handmade art and independent illustrators.",
+    "location": "Manaki Cinema",
+    "time": "08.03.2027 | 18:30h",
+    "sections": [
+      "art",
+      "planAhead"
+    ]
   },
   {
     "id": 86,
-    "category": "Bars",
-    "title": "Gin & Tonic Masterclass Night",
-    "description": "Botanical infuser tasting with specialty gins.",
-    "location": "Bar Brick",
-    "time": "25.10.2026 | 20:30h"
+    "category": "Art",
+    "title": "Sculpture in the City — Edition 2",
+    "description": "An exhibition of contemporary sculpture.",
+    "location": "Center for Culture Bitola",
+    "time": "11.03.2027 | 19:00h",
+    "sections": [
+      "art",
+      "mostPopular"
+    ]
   },
   {
     "id": 87,
-    "category": "Bars",
-    "title": "Karaoke Pop Night",
-    "description": "Open-mic karaoke with prizes for best performance.",
-    "location": "Pub Camelot",
-    "time": "28.10.2026 | 22:00h"
+    "category": "Art",
+    "title": "Film and Conversation — Edition 2",
+    "description": "A screening followed by a discussion with the audience.",
+    "location": "Officers' House Bitola",
+    "time": "14.03.2027 | 20:30h",
+    "sections": [
+      "art",
+      "mostPopular"
+    ]
   },
   {
     "id": 88,
-    "category": "Bars",
-    "title": "Deep House Lounge Sessions",
-    "description": "Sunset DJ set with panoramic balcony views.",
-    "location": "Sky Lounge Epinal",
-    "time": "31.10.2026 | 22:30h"
+    "category": "Art",
+    "title": "Traditional Craft Showcase — Edition 2",
+    "description": "A showcase of local crafts and handmade objects.",
+    "location": "Magaza Gallery",
+    "time": "19.12.2026 | 21:00h",
+    "sections": [
+      "art",
+      "planAhead",
+      "todaysEvents"
+    ]
   },
   {
     "id": 89,
-    "category": "Bars",
-    "title": "Irish Pub Quiz Night",
-    "description": "Trivia teams competition with draft stout specials.",
-    "location": "Irish Pub Dublin",
-    "time": "03.11.2026 | 20:00h"
+    "category": "Art",
+    "title": "Contemporary Art Exhibition — Edition 3",
+    "description": "A curated exhibition of emerging Macedonian artists.",
+    "location": "NI Institute and Museum Bitola",
+    "time": "22.12.2026 | 22:30h",
+    "sections": [
+      "art"
+    ]
   },
   {
     "id": 90,
-    "category": "Bars",
-    "title": "Salsa & Bachata Social Dance",
-    "description": "Latin dance workshop followed by open floor night.",
-    "location": "Bar Belvedere",
-    "time": "06.11.2026 | 21:00h"
+    "category": "Art",
+    "title": "Watercolour Workshop — Edition 3",
+    "description": "A hands-on workshop exploring colour and composition.",
+    "location": "Manaki Cinema",
+    "time": "25.12.2026 | 17:00h",
+    "sections": [
+      "art",
+      "mostPopular"
+    ]
   },
   {
     "id": 91,
-    "category": "Bars",
-    "title": "Whisky Single Malt Night",
-    "description": "Guided tasting of aged Scotch and Irish whiskies.",
-    "location": "Rock Bar Bourbon",
-    "time": "09.11.2026 | 20:30h"
+    "category": "Art",
+    "title": "Photography: Streets of Bitola — Edition 3",
+    "description": "A photo exhibition capturing everyday city life.",
+    "location": "Center for Culture Bitola",
+    "time": "28.12.2026 | 18:30h",
+    "sections": [
+      "art",
+      "mostPopular",
+      "planAhead"
+    ]
   },
   {
     "id": 92,
-    "category": "Bars",
-    "title": "Funk & Soul Vinyl Party",
-    "description": "Groovy 70s vinyl hits spun by DJ Veteran.",
-    "location": "Bar Čaršija",
-    "time": "12.11.2026 | 22:00h"
+    "category": "Art",
+    "title": "Open Studio Day — Edition 3",
+    "description": "Meet local artists and explore their creative process.",
+    "location": "Officers' House Bitola",
+    "time": "31.12.2026 | 19:00h",
+    "sections": [
+      "art",
+      "planAhead"
+    ]
   },
   {
     "id": 93,
-    "category": "Bars",
-    "title": "Mulled Wine Autumn Opening",
-    "description": "Hot spiced wine and warm winter drinks.",
-    "location": "Shirok Sokak Patio",
-    "time": "15.11.2026 | 19:00h"
+    "category": "Art",
+    "title": "Theatre Night: New Voices — Edition 3",
+    "description": "An evening of contemporary short theatre pieces.",
+    "location": "Magaza Gallery",
+    "time": "03.01.2027 | 20:30h",
+    "sections": [
+      "art",
+      "mostPopular"
+    ]
   },
   {
     "id": 94,
-    "category": "Bars",
-    "title": "Electronic Techno Underground",
-    "description": "Minimal techno and underground beats session.",
-    "location": "Club Substation",
-    "time": "18.11.2026 | 23:30h"
+    "category": "Art",
+    "title": "Mosaic Art Workshop — Edition 3",
+    "description": "Create a small mosaic artwork with guided instruction.",
+    "location": "NI Institute and Museum Bitola",
+    "time": "06.01.2027 | 21:00h",
+    "sections": [
+      "art"
+    ]
   },
   {
     "id": 95,
-    "category": "Bars",
-    "title": "Acoustic Blues & Harmonica",
-    "description": "Live blues performance in an intimate vintage setting.",
-    "location": "Old Town Pub",
-    "time": "21.11.2026 | 21:00h"
+    "category": "Art",
+    "title": "Illustration Market — Edition 3",
+    "description": "Discover prints, handmade art and independent illustrators.",
+    "location": "Manaki Cinema",
+    "time": "09.01.2027 | 22:30h",
+    "sections": [
+      "art"
+    ]
   },
   {
     "id": 96,
-    "category": "Bars",
-    "title": "Tequila & Taco Fiesta",
-    "description": "Mexican cocktails and spicy finger food night.",
-    "location": "Lounge Bar Porta",
-    "time": "24.11.2026 | 20:00h"
+    "category": "Art",
+    "title": "Sculpture in the City — Edition 3",
+    "description": "An exhibition of contemporary sculpture.",
+    "location": "Center for Culture Bitola",
+    "time": "12.01.2027 | 17:00h",
+    "sections": [
+      "art",
+      "mostPopular",
+      "planAhead"
+    ]
   },
   {
     "id": 97,
-    "category": "Bars",
-    "title": "Stand-up Comedy Open Mic",
-    "description": "Local comedians deliver live stand-up comedy sets.",
-    "location": "Pub Camelot",
-    "time": "27.11.2026 | 21:00h"
+    "category": "Art",
+    "title": "Film and Conversation — Edition 3",
+    "description": "A screening followed by a discussion with the audience.",
+    "location": "Officers' House Bitola",
+    "time": "15.01.2027 | 18:30h",
+    "sections": [
+      "art",
+      "planAhead"
+    ]
   },
   {
     "id": 98,
-    "category": "Bars",
-    "title": "Indie Pop Chillout Night",
-    "description": "Soft indie pop playlists with specialty warm cider.",
-    "location": "Cafe & Bar Intermezzo",
-    "time": "29.11.2026 | 20:30h"
+    "category": "Art",
+    "title": "Traditional Craft Showcase — Edition 3",
+    "description": "A showcase of local crafts and handmade objects.",
+    "location": "Magaza Gallery",
+    "time": "18.01.2027 | 19:00h",
+    "sections": [
+      "art"
+    ]
   },
   {
     "id": 99,
-    "category": "Bars",
-    "title": "Retro 90s Dance Hits",
-    "description": "Throwback Eurodance hits and theme costume party.",
-    "location": "Bar Brick",
-    "time": "02.12.2026 | 22:00h"
+    "category": "Art",
+    "title": "Contemporary Art Exhibition — Edition 4",
+    "description": "A curated exhibition of emerging Macedonian artists.",
+    "location": "NI Institute and Museum Bitola",
+    "time": "21.01.2027 | 20:30h",
+    "sections": [
+      "art",
+      "mostPopular",
+      "todaysEvents"
+    ]
   },
   {
     "id": 100,
-    "category": "Bars",
-    "title": "Champagne & Winter Cocktails",
-    "description": "Sparkling wines and mixologist winter cocktails.",
-    "location": "Sky Lounge Epinal",
-    "time": "05.12.2026 | 21:30h"
+    "category": "Art",
+    "title": "Watercolour Workshop — Edition 4",
+    "description": "A hands-on workshop exploring colour and composition.",
+    "location": "Manaki Cinema",
+    "time": "24.01.2027 | 21:00h",
+    "sections": [
+      "art",
+      "planAhead"
+    ]
   },
   {
     "id": 101,
-    "category": "Restaurants",
-    "title": "Pelister Trout Gourmet Evening",
-    "description": "Fresh lake trout paired with Tikveš white wines.",
-    "location": "Restaurant Grne Bitola",
-    "time": "11.10.2026 | 19:30h"
+    "category": "Art",
+    "title": "Photography: Streets of Bitola — Edition 4",
+    "description": "A photo exhibition capturing everyday city life.",
+    "location": "Center for Culture Bitola",
+    "time": "27.01.2027 | 22:30h",
+    "sections": [
+      "art",
+      "mostPopular"
+    ]
   },
   {
     "id": 102,
-    "category": "Restaurants",
-    "title": "Traditional Tavče Gravče Feast",
-    "description": "Authentic baked beans in clay pots with local sausage.",
-    "location": "Kukla Traditional Tavern",
-    "time": "14.10.2026 | 13:00h"
+    "category": "Tech",
+    "title": "Macedonia Tech Meetup",
+    "description": "A casual meetup for developers, designers and founders.",
+    "location": "Faculty of Information and Communication Technologies",
+    "time": "30.01.2027 | 17:00h",
+    "sections": [
+      "tech",
+      "mostPopular"
+    ]
   },
   {
     "id": 103,
-    "category": "Restaurants",
-    "title": "Ciflik Winery Harvest Dinner",
-    "description": "5-course menu with local wine pairing.",
-    "location": "Ciflik Winery (4km from Bitola)",
-    "time": "17.10.2026 | 20:00h"
+    "category": "Tech",
+    "title": "AI for Everyday Work",
+    "description": "Practical demonstrations of useful AI workflows.",
+    "location": "Youth Cultural Center Bitola",
+    "time": "02.02.2027 | 18:30h",
+    "sections": [
+      "tech",
+      "planAhead"
+    ]
   },
   {
     "id": 104,
-    "category": "Restaurants",
-    "title": "Macedonian BBQ & Skopsko Night",
-    "description": "Grilled kebapi and pljeskavica grill special.",
-    "location": "Kafana Rekord",
-    "time": "20.10.2026 | 19:00h"
+    "category": "Tech",
+    "title": "Frontend Community Night",
+    "description": "Talks and networking for frontend developers.",
+    "location": "Hotel Epinal",
+    "time": "05.02.2027 | 19:00h",
+    "sections": [
+      "tech",
+      "planAhead"
+    ]
   },
   {
     "id": 105,
-    "category": "Restaurants",
-    "title": "Italian Pasta & Woodfired Pizza",
-    "description": "Fresh handmade pasta with truffles from Baba Mountain.",
-    "location": "Pizzeria Kus-Kus",
-    "time": "23.10.2026 | 18:30h"
+    "category": "Tech",
+    "title": "UX Design Workshop",
+    "description": "A practical session on user research and interface design.",
+    "location": "Center for Culture Bitola",
+    "time": "08.02.2027 | 20:30h",
+    "sections": [
+      "tech",
+      "mostPopular"
+    ]
   },
   {
     "id": 106,
-    "category": "Restaurants",
-    "title": "Wild Mushroom Tasting Menu",
-    "description": "Chanterelles and porcini dishes collected from Mt. Pelister.",
-    "location": "Hotel Molika Restaurant",
-    "time": "26.10.2026 | 19:00h"
+    "category": "Tech",
+    "title": "Startup Pitch Evening",
+    "description": "Local teams present ideas and receive feedback.",
+    "location": "Coworking Bitola",
+    "time": "11.02.2027 | 21:00h",
+    "sections": [
+      "tech",
+      "mostPopular"
+    ]
   },
   {
     "id": 107,
-    "category": "Restaurants",
-    "title": "Old Bazaar Kebapchinca Tour",
-    "description": "Sampling traditional beef and lamb kebaps.",
-    "location": "Destan Old Bazaar",
-    "time": "29.10.2026 | 12:30h"
+    "category": "Tech",
+    "title": "Women in Tech Meetup",
+    "description": "An evening of talks, community and networking.",
+    "location": "Faculty of Information and Communication Technologies",
+    "time": "14.02.2027 | 22:30h",
+    "sections": [
+      "tech"
+    ]
   },
   {
     "id": 108,
-    "category": "Restaurants",
-    "title": "Seafood & Aegean Delicacies",
-    "description": "Grilled octopus, calamari, and Mediterranean salads.",
-    "location": "Restaurant Korzo",
-    "time": "01.11.2026 | 20:00h"
+    "category": "Tech",
+    "title": "No-Code Lab",
+    "description": "Build a simple digital product with no-code tools.",
+    "location": "Youth Cultural Center Bitola",
+    "time": "17.02.2027 | 17:00h",
+    "sections": [
+      "tech",
+      "mostPopular",
+      "planAhead"
+    ]
   },
   {
     "id": 109,
-    "category": "Restaurants",
-    "title": "Slow-Cooked Veal Roast Special",
-    "description": "Tender veal baked in traditional brick ovens.",
-    "location": "Kafana Belvedere",
-    "time": "04.11.2026 | 18:00h"
+    "category": "Tech",
+    "title": "Cybersecurity Basics",
+    "description": "An introductory talk on staying safer online.",
+    "location": "Hotel Epinal",
+    "time": "20.02.2027 | 18:30h",
+    "sections": [
+      "tech",
+      "planAhead"
+    ]
   },
   {
     "id": 110,
-    "category": "Restaurants",
-    "title": "Artisanal Cheese & Wine Pairing",
-    "description": "Galichnik yellow cheese and Vranec red wines.",
-    "location": "Restaurant Grne",
-    "time": "07.11.2026 | 19:30h"
+    "category": "Tech",
+    "title": "Creative Coding Session",
+    "description": "Explore interactive visuals through code.",
+    "location": "Center for Culture Bitola",
+    "time": "23.02.2027 | 19:00h",
+    "sections": [
+      "tech",
+      "todaysEvents"
+    ]
   },
   {
     "id": 111,
-    "category": "Restaurants",
-    "title": "Sirenje vo Furna Bake Night",
-    "description": "Melted cheese in earthenware dishes with crusty bread.",
-    "location": "Kukla Traditional Tavern",
-    "time": "10.11.2026 | 19:00h"
+    "category": "Tech",
+    "title": "Digital Product Conference",
+    "description": "A compact conference about building better products.",
+    "location": "Coworking Bitola",
+    "time": "26.02.2027 | 20:30h",
+    "sections": [
+      "tech",
+      "mostPopular"
+    ]
   },
   {
     "id": 112,
-    "category": "Restaurants",
-    "title": "Balkan Steakhouse Showcase",
-    "description": "Dry-aged ribeye and t-bone steaks cooked over coals.",
-    "location": "Steakhouse Prime",
-    "time": "13.11.2026 | 20:30h"
+    "category": "Tech",
+    "title": "Macedonia Tech Meetup — Edition 2",
+    "description": "A casual meetup for developers, designers and founders.",
+    "location": "Faculty of Information and Communication Technologies",
+    "time": "01.03.2027 | 21:00h",
+    "sections": [
+      "tech",
+      "planAhead"
+    ]
   },
   {
     "id": 113,
-    "category": "Restaurants",
-    "title": "Vegetarian & Vegan Feast",
-    "description": "Plant-based Macedonian ajvar, pinjur, and roasted peppers.",
-    "location": "Green Bistro Bitola",
-    "time": "16.11.2026 | 18:00h"
+    "category": "Tech",
+    "title": "AI for Everyday Work — Edition 2",
+    "description": "Practical demonstrations of useful AI workflows.",
+    "location": "Youth Cultural Center Bitola",
+    "time": "04.03.2027 | 22:30h",
+    "sections": [
+      "tech"
+    ]
   },
   {
     "id": 114,
-    "category": "Restaurants",
-    "title": "Macedonian Pastrmajlija Day",
-    "description": "Traditional oval bread pie baked with salted pork meat.",
-    "location": "Kafana Rekord",
-    "time": "18.11.2026 | 13:00h"
+    "category": "Tech",
+    "title": "Frontend Community Night — Edition 2",
+    "description": "Talks and networking for frontend developers.",
+    "location": "Hotel Epinal",
+    "time": "07.03.2027 | 17:00h",
+    "sections": [
+      "tech",
+      "mostPopular"
+    ]
   },
   {
     "id": 115,
-    "category": "Restaurants",
-    "title": "Sweets & Baklava Night",
-    "description": "Traditional Ottoman sweets, kadaif, and Turkish coffee.",
-    "location": "Old Bazaar Sweet Shop",
-    "time": "21.11.2026 | 17:00h"
+    "category": "Tech",
+    "title": "UX Design Workshop — Edition 2",
+    "description": "A practical session on user research and interface design.",
+    "location": "Center for Culture Bitola",
+    "time": "10.03.2027 | 18:30h",
+    "sections": [
+      "tech",
+      "planAhead"
+    ]
   },
   {
     "id": 116,
-    "category": "Restaurants",
-    "title": "Asian Fusion & Sushi Night",
-    "description": "Fresh sushi rolls, ramen, and Asian dumplings.",
-    "location": "Bistro Zen",
-    "time": "24.11.2026 | 19:30h"
+    "category": "Tech",
+    "title": "Startup Pitch Evening — Edition 2",
+    "description": "Local teams present ideas and receive feedback.",
+    "location": "Coworking Bitola",
+    "time": "13.03.2027 | 19:00h",
+    "sections": [
+      "tech",
+      "planAhead",
+      "mostPopular"
+    ]
   },
   {
     "id": 117,
-    "category": "Restaurants",
-    "title": "Game Meat Special Dinner",
-    "description": "Venison and wild boar stew with homemade polenta.",
-    "location": "Hotel Molika Restaurant",
-    "time": "27.11.2026 | 20:00h"
+    "category": "Tech",
+    "title": "Women in Tech Meetup — Edition 2",
+    "description": "An evening of talks, community and networking.",
+    "location": "Faculty of Information and Communication Technologies",
+    "time": "16.03.2027 | 20:30h",
+    "sections": [
+      "tech",
+      "mostPopular"
+    ]
   },
   {
     "id": 118,
-    "category": "Restaurants",
-    "title": "Street Food & Gourmet Burgers",
-    "description": "Smokey smash burgers and seasoned wedge fries.",
-    "location": "Burger Lab Shirok Sokak",
-    "time": "30.11.2026 | 18:30h"
+    "category": "Tech",
+    "title": "No-Code Lab — Edition 2",
+    "description": "Build a simple digital product with no-code tools.",
+    "location": "Youth Cultural Center Bitola",
+    "time": "21.12.2026 | 21:00h",
+    "sections": [
+      "tech"
+    ]
   },
   {
     "id": 119,
-    "category": "Restaurants",
-    "title": "Winter Soup & Chowder Tasting",
-    "description": "Warm veal chorba and fish soups served with garlic bread.",
-    "location": "Kafana Belvedere",
-    "time": "02.12.2026 | 14:00h"
+    "category": "Tech",
+    "title": "Cybersecurity Basics — Edition 2",
+    "description": "An introductory talk on staying safer online.",
+    "location": "Hotel Epinal",
+    "time": "24.12.2026 | 22:30h",
+    "sections": [
+      "tech"
+    ]
   },
   {
     "id": 120,
+    "category": "Tech",
+    "title": "Creative Coding Session — Edition 2",
+    "description": "Explore interactive visuals through code.",
+    "location": "Center for Culture Bitola",
+    "time": "27.12.2026 | 17:00h",
+    "sections": [
+      "tech",
+      "mostPopular",
+      "planAhead"
+    ]
+  },
+  {
+    "id": 121,
+    "category": "Tech",
+    "title": "Digital Product Conference — Edition 2",
+    "description": "A compact conference about building better products.",
+    "location": "Coworking Bitola",
+    "time": "30.12.2026 | 18:30h",
+    "sections": [
+      "tech",
+      "todaysEvents",
+      "mostPopular",
+      "planAhead"
+    ]
+  },
+  {
+    "id": 122,
+    "category": "Tech",
+    "title": "Macedonia Tech Meetup — Edition 3",
+    "description": "A casual meetup for developers, designers and founders.",
+    "location": "Faculty of Information and Communication Technologies",
+    "time": "02.01.2027 | 19:00h",
+    "sections": [
+      "tech"
+    ]
+  },
+  {
+    "id": 123,
+    "category": "Tech",
+    "title": "AI for Everyday Work — Edition 3",
+    "description": "Practical demonstrations of useful AI workflows.",
+    "location": "Youth Cultural Center Bitola",
+    "time": "05.01.2027 | 20:30h",
+    "sections": [
+      "tech",
+      "mostPopular"
+    ]
+  },
+  {
+    "id": 124,
+    "category": "Tech",
+    "title": "Frontend Community Night — Edition 3",
+    "description": "Talks and networking for frontend developers.",
+    "location": "Hotel Epinal",
+    "time": "08.01.2027 | 21:00h",
+    "sections": [
+      "tech",
+      "planAhead"
+    ]
+  },
+  {
+    "id": 125,
+    "category": "Tech",
+    "title": "UX Design Workshop — Edition 3",
+    "description": "A practical session on user research and interface design.",
+    "location": "Center for Culture Bitola",
+    "time": "11.01.2027 | 22:30h",
+    "sections": [
+      "tech"
+    ]
+  },
+  {
+    "id": 126,
+    "category": "Tech",
+    "title": "Startup Pitch Evening — Edition 3",
+    "description": "Local teams present ideas and receive feedback.",
+    "location": "Coworking Bitola",
+    "time": "14.01.2027 | 17:00h",
+    "sections": [
+      "tech",
+      "mostPopular"
+    ]
+  },
+  {
+    "id": 127,
+    "category": "Tech",
+    "title": "Women in Tech Meetup — Edition 3",
+    "description": "An evening of talks, community and networking.",
+    "location": "Faculty of Information and Communication Technologies",
+    "time": "17.01.2027 | 18:30h",
+    "sections": [
+      "tech",
+      "planAhead"
+    ]
+  },
+  {
+    "id": 128,
+    "category": "Tech",
+    "title": "No-Code Lab — Edition 3",
+    "description": "Build a simple digital product with no-code tools.",
+    "location": "Youth Cultural Center Bitola",
+    "time": "20.01.2027 | 19:00h",
+    "sections": [
+      "tech",
+      "planAhead"
+    ]
+  },
+  {
+    "id": 129,
+    "category": "Tech",
+    "title": "Cybersecurity Basics — Edition 3",
+    "description": "An introductory talk on staying safer online.",
+    "location": "Hotel Epinal",
+    "time": "23.01.2027 | 20:30h",
+    "sections": [
+      "tech",
+      "mostPopular"
+    ]
+  },
+  {
+    "id": 130,
+    "category": "Tech",
+    "title": "Creative Coding Session — Edition 3",
+    "description": "Explore interactive visuals through code.",
+    "location": "Center for Culture Bitola",
+    "time": "26.01.2027 | 21:00h",
+    "sections": [
+      "tech"
+    ]
+  },
+  {
+    "id": 131,
+    "category": "Tech",
+    "title": "Digital Product Conference — Edition 3",
+    "description": "A compact conference about building better products.",
+    "location": "Coworking Bitola",
+    "time": "29.01.2027 | 22:30h",
+    "sections": [
+      "tech",
+      "mostPopular"
+    ]
+  },
+  {
+    "id": 132,
+    "category": "Tech",
+    "title": "Macedonia Tech Meetup — Edition 4",
+    "description": "A casual meetup for developers, designers and founders.",
+    "location": "Faculty of Information and Communication Technologies",
+    "time": "01.02.2027 | 17:00h",
+    "sections": [
+      "tech",
+      "mostPopular",
+      "planAhead",
+      "todaysEvents"
+    ]
+  },
+  {
+    "id": 133,
+    "category": "Tech",
+    "title": "AI for Everyday Work — Edition 4",
+    "description": "Practical demonstrations of useful AI workflows.",
+    "location": "Youth Cultural Center Bitola",
+    "time": "04.02.2027 | 18:30h",
+    "sections": [
+      "tech",
+      "planAhead"
+    ]
+  },
+  {
+    "id": 134,
+    "category": "Tech",
+    "title": "Frontend Community Night — Edition 4",
+    "description": "Talks and networking for frontend developers.",
+    "location": "Hotel Epinal",
+    "time": "07.02.2027 | 19:00h",
+    "sections": [
+      "tech"
+    ]
+  },
+  {
+    "id": 135,
+    "category": "Bars",
+    "title": "Live Music at Porta Jazz",
+    "description": "A relaxed bar evening with live local music.",
+    "location": "Porta Jazz",
+    "time": "10.02.2027 | 20:30h",
+    "sections": [
+      "bars",
+      "mostPopular"
+    ]
+  },
+  {
+    "id": 136,
+    "category": "Bars",
+    "title": "Friday Cocktail Social",
+    "description": "Signature cocktails and a laid-back atmosphere.",
+    "location": "Gold Felicia",
+    "time": "13.02.2027 | 21:00h",
+    "sections": [
+      "bars",
+      "planAhead",
+      "mostPopular"
+    ]
+  },
+  {
+    "id": 137,
+    "category": "Bars",
+    "title": "Vinyl Listening Night",
+    "description": "Listen to selected records with fellow music lovers.",
+    "location": "Positive",
+    "time": "16.02.2027 | 22:30h",
+    "sections": [
+      "bars"
+    ]
+  },
+  {
+    "id": 138,
+    "category": "Bars",
+    "title": "Quiz Night",
+    "description": "Gather a team and test your general knowledge.",
+    "location": "Bar Kino",
+    "time": "19.02.2027 | 17:00h",
+    "sections": [
+      "bars",
+      "mostPopular"
+    ]
+  },
+  {
+    "id": 139,
+    "category": "Bars",
+    "title": "Acoustic Bar Session",
+    "description": "An intimate live acoustic performance.",
+    "location": "The House",
+    "time": "22.02.2027 | 18:30h",
+    "sections": [
+      "bars",
+      "planAhead"
+    ]
+  },
+  {
+    "id": 140,
+    "category": "Bars",
+    "title": "Board Games Evening",
+    "description": "Bring friends for a night of classic and modern games.",
+    "location": "Porta Jazz",
+    "time": "25.02.2027 | 19:00h",
+    "sections": [
+      "bars",
+      "planAhead"
+    ]
+  },
+  {
+    "id": 141,
+    "category": "Bars",
+    "title": "Sunset DJ Session",
+    "description": "An upbeat DJ set and drinks with friends.",
+    "location": "Gold Felicia",
+    "time": "28.02.2027 | 20:30h",
+    "sections": [
+      "bars",
+      "mostPopular"
+    ]
+  },
+  {
+    "id": 142,
+    "category": "Bars",
+    "title": "Open Mic Night",
+    "description": "Local performers take the stage for music and poetry.",
+    "location": "Positive",
+    "time": "03.03.2027 | 21:00h",
+    "sections": [
+      "bars"
+    ]
+  },
+  {
+    "id": 143,
+    "category": "Bars",
+    "title": "Craft Drinks Tasting",
+    "description": "Discover a selection of locally inspired drinks.",
+    "location": "Bar Kino",
+    "time": "06.03.2027 | 22:30h",
+    "sections": [
+      "bars",
+      "todaysEvents"
+    ]
+  },
+  {
+    "id": 144,
+    "category": "Bars",
+    "title": "Retro Party Night",
+    "description": "A themed night of throwback hits.",
+    "location": "The House",
+    "time": "09.03.2027 | 17:00h",
+    "sections": [
+      "bars",
+      "mostPopular",
+      "planAhead"
+    ]
+  },
+  {
+    "id": 145,
+    "category": "Bars",
+    "title": "Live Music at Porta Jazz — Edition 2",
+    "description": "A relaxed bar evening with live local music.",
+    "location": "Porta Jazz",
+    "time": "12.03.2027 | 18:30h",
+    "sections": [
+      "bars",
+      "planAhead"
+    ]
+  },
+  {
+    "id": 146,
+    "category": "Bars",
+    "title": "Friday Cocktail Social — Edition 2",
+    "description": "Signature cocktails and a laid-back atmosphere.",
+    "location": "Gold Felicia",
+    "time": "15.03.2027 | 19:00h",
+    "sections": [
+      "bars",
+      "mostPopular"
+    ]
+  },
+  {
+    "id": 147,
+    "category": "Bars",
+    "title": "Vinyl Listening Night — Edition 2",
+    "description": "Listen to selected records with fellow music lovers.",
+    "location": "Positive",
+    "time": "20.12.2026 | 20:30h",
+    "sections": [
+      "bars",
+      "mostPopular"
+    ]
+  },
+  {
+    "id": 148,
+    "category": "Bars",
+    "title": "Quiz Night — Edition 2",
+    "description": "Gather a team and test your general knowledge.",
+    "location": "Bar Kino",
+    "time": "23.12.2026 | 21:00h",
+    "sections": [
+      "bars",
+      "planAhead"
+    ]
+  },
+  {
+    "id": 149,
+    "category": "Bars",
+    "title": "Acoustic Bar Session — Edition 2",
+    "description": "An intimate live acoustic performance.",
+    "location": "The House",
+    "time": "26.12.2026 | 22:30h",
+    "sections": [
+      "bars"
+    ]
+  },
+  {
+    "id": 150,
+    "category": "Bars",
+    "title": "Board Games Evening — Edition 2",
+    "description": "Bring friends for a night of classic and modern games.",
+    "location": "Porta Jazz",
+    "time": "29.12.2026 | 17:00h",
+    "sections": [
+      "bars",
+      "mostPopular"
+    ]
+  },
+  {
+    "id": 151,
+    "category": "Bars",
+    "title": "Sunset DJ Session — Edition 2",
+    "description": "An upbeat DJ set and drinks with friends.",
+    "location": "Gold Felicia",
+    "time": "01.01.2027 | 18:30h",
+    "sections": [
+      "bars",
+      "mostPopular",
+      "planAhead"
+    ]
+  },
+  {
+    "id": 152,
+    "category": "Bars",
+    "title": "Open Mic Night — Edition 2",
+    "description": "Local performers take the stage for music and poetry.",
+    "location": "Positive",
+    "time": "04.01.2027 | 19:00h",
+    "sections": [
+      "bars",
+      "planAhead"
+    ]
+  },
+  {
+    "id": 153,
+    "category": "Bars",
+    "title": "Craft Drinks Tasting — Edition 2",
+    "description": "Discover a selection of locally inspired drinks.",
+    "location": "Bar Kino",
+    "time": "07.01.2027 | 20:30h",
+    "sections": [
+      "bars",
+      "mostPopular"
+    ]
+  },
+  {
+    "id": 154,
+    "category": "Bars",
+    "title": "Retro Party Night — Edition 2",
+    "description": "A themed night of throwback hits.",
+    "location": "The House",
+    "time": "10.01.2027 | 21:00h",
+    "sections": [
+      "bars",
+      "todaysEvents"
+    ]
+  },
+  {
+    "id": 155,
+    "category": "Bars",
+    "title": "Live Music at Porta Jazz — Edition 3",
+    "description": "A relaxed bar evening with live local music.",
+    "location": "Porta Jazz",
+    "time": "13.01.2027 | 22:30h",
+    "sections": [
+      "bars"
+    ]
+  },
+  {
+    "id": 156,
+    "category": "Bars",
+    "title": "Friday Cocktail Social — Edition 3",
+    "description": "Signature cocktails and a laid-back atmosphere.",
+    "location": "Gold Felicia",
+    "time": "16.01.2027 | 17:00h",
+    "sections": [
+      "bars",
+      "mostPopular",
+      "planAhead"
+    ]
+  },
+  {
+    "id": 157,
+    "category": "Bars",
+    "title": "Vinyl Listening Night — Edition 3",
+    "description": "Listen to selected records with fellow music lovers.",
+    "location": "Positive",
+    "time": "19.01.2027 | 18:30h",
+    "sections": [
+      "bars",
+      "planAhead"
+    ]
+  },
+  {
+    "id": 158,
+    "category": "Bars",
+    "title": "Quiz Night — Edition 3",
+    "description": "Gather a team and test your general knowledge.",
+    "location": "Bar Kino",
+    "time": "22.01.2027 | 19:00h",
+    "sections": [
+      "bars"
+    ]
+  },
+  {
+    "id": 159,
+    "category": "Bars",
+    "title": "Acoustic Bar Session — Edition 3",
+    "description": "An intimate live acoustic performance.",
+    "location": "The House",
+    "time": "25.01.2027 | 20:30h",
+    "sections": [
+      "bars",
+      "mostPopular"
+    ]
+  },
+  {
+    "id": 160,
+    "category": "Bars",
+    "title": "Board Games Evening — Edition 3",
+    "description": "Bring friends for a night of classic and modern games.",
+    "location": "Porta Jazz",
+    "time": "28.01.2027 | 21:00h",
+    "sections": [
+      "bars",
+      "planAhead"
+    ]
+  },
+  {
+    "id": 161,
+    "category": "Bars",
+    "title": "Sunset DJ Session — Edition 3",
+    "description": "An upbeat DJ set and drinks with friends.",
+    "location": "Gold Felicia",
+    "time": "31.01.2027 | 22:30h",
+    "sections": [
+      "bars",
+      "mostPopular"
+    ]
+  },
+  {
+    "id": 162,
+    "category": "Bars",
+    "title": "Open Mic Night — Edition 3",
+    "description": "Local performers take the stage for music and poetry.",
+    "location": "Positive",
+    "time": "03.02.2027 | 17:00h",
+    "sections": [
+      "bars",
+      "mostPopular"
+    ]
+  },
+  {
+    "id": 163,
+    "category": "Bars",
+    "title": "Craft Drinks Tasting — Edition 3",
+    "description": "Discover a selection of locally inspired drinks.",
+    "location": "Bar Kino",
+    "time": "06.02.2027 | 18:30h",
+    "sections": [
+      "bars",
+      "planAhead"
+    ]
+  },
+  {
+    "id": 164,
+    "category": "Bars",
+    "title": "Retro Party Night — Edition 3",
+    "description": "A themed night of throwback hits.",
+    "location": "The House",
+    "time": "09.02.2027 | 19:00h",
+    "sections": [
+      "bars",
+      "planAhead"
+    ]
+  },
+  {
+    "id": 165,
+    "category": "Bars",
+    "title": "Live Music at Porta Jazz — Edition 4",
+    "description": "A relaxed bar evening with live local music.",
+    "location": "Porta Jazz",
+    "time": "12.02.2027 | 20:30h",
+    "sections": [
+      "bars",
+      "mostPopular",
+      "todaysEvents"
+    ]
+  },
+  {
+    "id": 166,
+    "category": "Bars",
+    "title": "Friday Cocktail Social — Edition 4",
+    "description": "Signature cocktails and a laid-back atmosphere.",
+    "location": "Gold Felicia",
+    "time": "15.02.2027 | 21:00h",
+    "sections": [
+      "bars",
+      "mostPopular"
+    ]
+  },
+  {
+    "id": 167,
+    "category": "Bars",
+    "title": "Vinyl Listening Night — Edition 4",
+    "description": "Listen to selected records with fellow music lovers.",
+    "location": "Positive",
+    "time": "18.02.2027 | 22:30h",
+    "sections": [
+      "bars"
+    ]
+  },
+  {
+    "id": 168,
     "category": "Restaurants",
-    "title": "New Year Gala Dinner Preview",
-    "description": "Multi-course festive sampling menu with live music.",
-    "location": "Hotel Epinal Restaurant",
-    "time": "05.12.2026 | 20:00h"
+    "title": "Taste of Pelagonia",
+    "description": "A special menu celebrating flavours from the Pelagonia region.",
+    "location": "Grne",
+    "time": "21.02.2027 | 17:00h",
+    "sections": [
+      "restaurants",
+      "mostPopular",
+      "planAhead"
+    ]
+  },
+  {
+    "id": 169,
+    "category": "Restaurants",
+    "title": "Sunday Brunch Table",
+    "description": "A relaxed brunch with seasonal dishes.",
+    "location": "Korzo",
+    "time": "24.02.2027 | 18:30h",
+    "sections": [
+      "restaurants",
+      "planAhead"
+    ]
+  },
+  {
+    "id": 170,
+    "category": "Restaurants",
+    "title": "Macedonian Food Workshop",
+    "description": "Learn to prepare a selection of traditional dishes.",
+    "location": "Jagoda",
+    "time": "27.02.2027 | 19:00h",
+    "sections": [
+      "restaurants"
+    ]
+  },
+  {
+    "id": 171,
+    "category": "Restaurants",
+    "title": "Chef's Seasonal Dinner",
+    "description": "A multi-course dinner inspired by seasonal ingredients.",
+    "location": "Belvedere",
+    "time": "02.03.2027 | 20:30h",
+    "sections": [
+      "restaurants",
+      "mostPopular"
+    ]
+  },
+  {
+    "id": 172,
+    "category": "Restaurants",
+    "title": "Dessert Tasting Evening",
+    "description": "Sample a selection of handmade desserts.",
+    "location": "Vino Bar Bure",
+    "time": "05.03.2027 | 21:00h",
+    "sections": [
+      "restaurants",
+      "planAhead"
+    ]
+  },
+  {
+    "id": 173,
+    "category": "Restaurants",
+    "title": "Mediterranean Night",
+    "description": "A menu inspired by fresh Mediterranean ingredients.",
+    "location": "Grne",
+    "time": "08.03.2027 | 22:30h",
+    "sections": [
+      "restaurants"
+    ]
+  },
+  {
+    "id": 174,
+    "category": "Restaurants",
+    "title": "Local Flavours Festival",
+    "description": "A food event featuring local producers and recipes.",
+    "location": "Korzo",
+    "time": "11.03.2027 | 17:00h",
+    "sections": [
+      "restaurants",
+      "mostPopular"
+    ]
+  },
+  {
+    "id": 175,
+    "category": "Restaurants",
+    "title": "Pizza Making Class",
+    "description": "Prepare your own pizza with guidance from the kitchen.",
+    "location": "Jagoda",
+    "time": "14.03.2027 | 18:30h",
+    "sections": [
+      "restaurants",
+      "planAhead"
+    ]
+  },
+  {
+    "id": 176,
+    "category": "Restaurants",
+    "title": "Coffee and Pastry Morning",
+    "description": "A casual gathering for coffee and freshly baked treats.",
+    "location": "Belvedere",
+    "time": "19.12.2026 | 19:00h",
+    "sections": [
+      "restaurants",
+      "planAhead",
+      "todaysEvents",
+      "mostPopular"
+    ]
+  },
+  {
+    "id": 177,
+    "category": "Restaurants",
+    "title": "Vegetarian Table",
+    "description": "A creative menu focused on vegetable-forward dishes.",
+    "location": "Vino Bar Bure",
+    "time": "22.12.2026 | 20:30h",
+    "sections": [
+      "restaurants",
+      "mostPopular"
+    ]
+  },
+  {
+    "id": 178,
+    "category": "Restaurants",
+    "title": "Taste of Pelagonia — Edition 2",
+    "description": "A special menu celebrating flavours from the Pelagonia region.",
+    "location": "Grne",
+    "time": "25.12.2026 | 21:00h",
+    "sections": [
+      "restaurants"
+    ]
+  },
+  {
+    "id": 179,
+    "category": "Restaurants",
+    "title": "Sunday Brunch Table — Edition 2",
+    "description": "A relaxed brunch with seasonal dishes.",
+    "location": "Korzo",
+    "time": "28.12.2026 | 22:30h",
+    "sections": [
+      "restaurants"
+    ]
+  },
+  {
+    "id": 180,
+    "category": "Restaurants",
+    "title": "Macedonian Food Workshop — Edition 2",
+    "description": "Learn to prepare a selection of traditional dishes.",
+    "location": "Jagoda",
+    "time": "31.12.2026 | 17:00h",
+    "sections": [
+      "restaurants",
+      "mostPopular",
+      "planAhead"
+    ]
+  },
+  {
+    "id": 181,
+    "category": "Restaurants",
+    "title": "Chef's Seasonal Dinner — Edition 2",
+    "description": "A multi-course dinner inspired by seasonal ingredients.",
+    "location": "Belvedere",
+    "time": "03.01.2027 | 18:30h",
+    "sections": [
+      "restaurants",
+      "mostPopular",
+      "planAhead"
+    ]
+  },
+  {
+    "id": 182,
+    "category": "Restaurants",
+    "title": "Dessert Tasting Evening — Edition 2",
+    "description": "Sample a selection of handmade desserts.",
+    "location": "Vino Bar Bure",
+    "time": "06.01.2027 | 19:00h",
+    "sections": [
+      "restaurants"
+    ]
+  },
+  {
+    "id": 183,
+    "category": "Restaurants",
+    "title": "Mediterranean Night — Edition 2",
+    "description": "A menu inspired by fresh Mediterranean ingredients.",
+    "location": "Grne",
+    "time": "09.01.2027 | 20:30h",
+    "sections": [
+      "restaurants",
+      "mostPopular"
+    ]
+  },
+  {
+    "id": 184,
+    "category": "Restaurants",
+    "title": "Local Flavours Festival — Edition 2",
+    "description": "A food event featuring local producers and recipes.",
+    "location": "Korzo",
+    "time": "12.01.2027 | 21:00h",
+    "sections": [
+      "restaurants",
+      "planAhead"
+    ]
+  },
+  {
+    "id": 185,
+    "category": "Restaurants",
+    "title": "Pizza Making Class — Edition 2",
+    "description": "Prepare your own pizza with guidance from the kitchen.",
+    "location": "Jagoda",
+    "time": "15.01.2027 | 22:30h",
+    "sections": [
+      "restaurants"
+    ]
+  },
+  {
+    "id": 186,
+    "category": "Restaurants",
+    "title": "Coffee and Pastry Morning — Edition 2",
+    "description": "A casual gathering for coffee and freshly baked treats.",
+    "location": "Belvedere",
+    "time": "18.01.2027 | 17:00h",
+    "sections": [
+      "restaurants",
+      "mostPopular"
+    ]
+  },
+  {
+    "id": 187,
+    "category": "Restaurants",
+    "title": "Vegetarian Table — Edition 2",
+    "description": "A creative menu focused on vegetable-forward dishes.",
+    "location": "Vino Bar Bure",
+    "time": "21.01.2027 | 18:30h",
+    "sections": [
+      "restaurants",
+      "todaysEvents",
+      "planAhead"
+    ]
+  },
+  {
+    "id": 188,
+    "category": "Restaurants",
+    "title": "Taste of Pelagonia — Edition 3",
+    "description": "A special menu celebrating flavours from the Pelagonia region.",
+    "location": "Grne",
+    "time": "24.01.2027 | 19:00h",
+    "sections": [
+      "restaurants",
+      "planAhead"
+    ]
+  },
+  {
+    "id": 189,
+    "category": "Restaurants",
+    "title": "Sunday Brunch Table — Edition 3",
+    "description": "A relaxed brunch with seasonal dishes.",
+    "location": "Korzo",
+    "time": "27.01.2027 | 20:30h",
+    "sections": [
+      "restaurants",
+      "mostPopular"
+    ]
+  },
+  {
+    "id": 190,
+    "category": "Restaurants",
+    "title": "Macedonian Food Workshop — Edition 3",
+    "description": "Learn to prepare a selection of traditional dishes.",
+    "location": "Jagoda",
+    "time": "30.01.2027 | 21:00h",
+    "sections": [
+      "restaurants"
+    ]
+  },
+  {
+    "id": 191,
+    "category": "Restaurants",
+    "title": "Chef's Seasonal Dinner — Edition 3",
+    "description": "A multi-course dinner inspired by seasonal ingredients.",
+    "location": "Belvedere",
+    "time": "02.02.2027 | 22:30h",
+    "sections": [
+      "restaurants",
+      "mostPopular"
+    ]
+  },
+  {
+    "id": 192,
+    "category": "Restaurants",
+    "title": "Dessert Tasting Evening — Edition 3",
+    "description": "Sample a selection of handmade desserts.",
+    "location": "Vino Bar Bure",
+    "time": "05.02.2027 | 17:00h",
+    "sections": [
+      "restaurants",
+      "mostPopular",
+      "planAhead"
+    ]
+  },
+  {
+    "id": 193,
+    "category": "Restaurants",
+    "title": "Mediterranean Night — Edition 3",
+    "description": "A menu inspired by fresh Mediterranean ingredients.",
+    "location": "Grne",
+    "time": "08.02.2027 | 18:30h",
+    "sections": [
+      "restaurants",
+      "planAhead"
+    ]
+  },
+  {
+    "id": 194,
+    "category": "Restaurants",
+    "title": "Local Flavours Festival — Edition 3",
+    "description": "A food event featuring local producers and recipes.",
+    "location": "Korzo",
+    "time": "11.02.2027 | 19:00h",
+    "sections": [
+      "restaurants"
+    ]
+  },
+  {
+    "id": 195,
+    "category": "Restaurants",
+    "title": "Pizza Making Class — Edition 3",
+    "description": "Prepare your own pizza with guidance from the kitchen.",
+    "location": "Jagoda",
+    "time": "14.02.2027 | 20:30h",
+    "sections": [
+      "restaurants",
+      "mostPopular"
+    ]
+  },
+  {
+    "id": 196,
+    "category": "Restaurants",
+    "title": "Coffee and Pastry Morning — Edition 3",
+    "description": "A casual gathering for coffee and freshly baked treats.",
+    "location": "Belvedere",
+    "time": "17.02.2027 | 21:00h",
+    "sections": [
+      "restaurants",
+      "planAhead",
+      "mostPopular"
+    ]
+  },
+  {
+    "id": 197,
+    "category": "Restaurants",
+    "title": "Vegetarian Table — Edition 3",
+    "description": "A creative menu focused on vegetable-forward dishes.",
+    "location": "Vino Bar Bure",
+    "time": "20.02.2027 | 22:30h",
+    "sections": [
+      "restaurants"
+    ]
+  },
+  {
+    "id": 198,
+    "category": "Restaurants",
+    "title": "Taste of Pelagonia — Edition 4",
+    "description": "A special menu celebrating flavours from the Pelagonia region.",
+    "location": "Grne",
+    "time": "23.02.2027 | 17:00h",
+    "sections": [
+      "restaurants",
+      "mostPopular",
+      "todaysEvents"
+    ]
+  },
+  {
+    "id": 199,
+    "category": "Restaurants",
+    "title": "Sunday Brunch Table — Edition 4",
+    "description": "A relaxed brunch with seasonal dishes.",
+    "location": "Korzo",
+    "time": "26.02.2027 | 18:30h",
+    "sections": [
+      "restaurants",
+      "planAhead"
+    ]
+  },
+  {
+    "id": 200,
+    "category": "Restaurants",
+    "title": "Macedonian Food Workshop — Edition 4",
+    "description": "Learn to prepare a selection of traditional dishes.",
+    "location": "Jagoda",
+    "time": "01.03.2027 | 19:00h",
+    "sections": [
+      "restaurants",
+      "planAhead"
+    ]
   }
 ]
